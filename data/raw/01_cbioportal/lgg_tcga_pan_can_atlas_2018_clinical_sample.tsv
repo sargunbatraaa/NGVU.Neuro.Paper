@@ -1,0 +1,515 @@
+studyId	patientId	sampleId	ANEUPLOIDY_SCORE	CANCER_TYPE	CANCER_TYPE_DETAILED	FRACTION_GENOME_ALTERED	GRADE	MSI_SCORE_MANTIS	MSI_SENSOR_SCORE	MUTATION_COUNT	ONCOTREE_CODE	SAMPLE_TYPE	SOMATIC_STATUS	TBL_SCORE	TISSUE_PROSPECTIVE_COLLECTION_INDICATOR	TISSUE_RETROSPECTIVE_COLLECTION_INDICATOR	TISSUE_SOURCE_SITE	TISSUE_SOURCE_SITE_CODE	TMB_NONSYNONYMOUS	TUMOR_TISSUE_SITE	TUMOR_TYPE
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-4938	TCGA-CS-4938-01	1	Glioma	Astrocytoma	0.0518	G2	0.303	0	14	DIFG	Primary	Matched	31	No	Yes	Thomas Jefferson University	CS	0.466666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-4941	TCGA-CS-4941-01	7	Glioma	Astrocytoma	0.2241	G3	0.2736	0	43	DIFG	Primary	Matched	26	No	Yes	Thomas Jefferson University	CS	1.466666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-4942	TCGA-CS-4942-01	2	Glioma	Astrocytoma	0.0937	G3	0.281	0.02	25	DIFG	Primary	Matched	22	No	Yes	Thomas Jefferson University	CS	0.866666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-4943	TCGA-CS-4943-01	5	Glioma	Astrocytoma	0.1625	G3	0.2751	0.25	24	DIFG	Primary	Matched	130	No	Yes	Thomas Jefferson University	CS	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-4944	TCGA-CS-4944-01	1	Glioma	Astrocytoma	0.0603	G2	0.2697	0.04	21	DIFG	Primary	Matched	20	No	Yes	Thomas Jefferson University	CS	0.7	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-5390	TCGA-CS-5390-01	2	Glioma	Oligodendroglioma	0.0511	G2	0.2623	0.1	43	ODG	Primary	Matched	6	No	Yes	Thomas Jefferson University	CS	1.466666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-5393	TCGA-CS-5393-01	0	Glioma	Astrocytoma	0.0569	G3	0.2715	0	24	DIFG	Primary	Matched	49	No	Yes	Thomas Jefferson University	CS	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-5394	TCGA-CS-5394-01	1	Glioma	Astrocytoma	0.0469	G3	0.3295	0.16	22	DIFG	Primary	Matched	5	No	Yes	Thomas Jefferson University	CS	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-5395	TCGA-CS-5395-01	8	Glioma	Oligodendroglioma	0.1861	G2	0.2735	0.07	42	ODG	Primary	Matched	28	No	Yes	Thomas Jefferson University	CS	1.4	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-5396	TCGA-CS-5396-01	6	Glioma	Oligodendroglioma	0.1259	G3	0.2798	0	28	ODG	Primary	Matched	14	No	Yes	Thomas Jefferson University	CS	0.933333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-5397	TCGA-CS-5397-01	9	Glioma	Astrocytoma	0.2628	G3	0.2936	0	33	DIFG	Primary	Matched	108	No	Yes	Thomas Jefferson University	CS	1.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6186	TCGA-CS-6186-01	7	Glioma	Oligoastrocytoma	0.1518	G3	0.2942	0.02	50	OAST	Primary	Matched	33	No	Yes	Thomas Jefferson University	CS	1.666666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6188	TCGA-CS-6188-01	6	Glioma	Astrocytoma	0.1406	G3	0.3077	0	36	DIFG	Primary	Matched	57	No	Yes	Thomas Jefferson University	CS	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6290	TCGA-CS-6290-01	0	Glioma	Astrocytoma	0.0133	G3	0.2888	0	20	DIFG	Primary	Matched	10	No	Yes	Thomas Jefferson University	CS	0.666666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6665	TCGA-CS-6665-01	19	Glioma	Astrocytoma	0.1319	G3	0.2995	0.05	61	DIFG	Primary	Matched	52	No	Yes	Thomas Jefferson University	CS	2.033333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6666	TCGA-CS-6666-01	8	Glioma	Astrocytoma	0.1644	G3	0.303	0	43	DIFG	Primary	Matched	133	No	Yes	Thomas Jefferson University	CS	1.433333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6667	TCGA-CS-6667-01	1	Glioma	Astrocytoma	0.0667	G2	0.3037	0	22	DIFG	Primary	Matched	10	No	Yes	Thomas Jefferson University	CS	0.7	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6668	TCGA-CS-6668-01	2	Glioma	Oligodendroglioma	0.1067	G2	0.3029	0.01	23	ODG	Primary	Matched	7	No	Yes	Thomas Jefferson University	CS	0.733333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6669	TCGA-CS-6669-01	0	Glioma	Oligodendroglioma	0.0000	G2	0.292	0	0	ODG	Primary	Matched	0	No	Yes	Thomas Jefferson University	CS	0	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-CS-6670	TCGA-CS-6670-01	2	Glioma	Oligodendroglioma	0.0595	G3	0.3002	0	32	ODG	Primary	Matched	7			Thomas Jefferson University	CS	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5270	TCGA-DB-5270-01	2	Glioma	Oligoastrocytoma	0.0614	G3	0.2639	0	21	OAST	Primary	Matched	13	No	Yes	Mayo Clinic - Rochester	DB	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5273	TCGA-DB-5273-01	1	Glioma	Astrocytoma	0.0173	G3	0.2724	0.02	11	DIFG	Primary	Matched	18	No	Yes	Mayo Clinic - Rochester	DB	0.366666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5274	TCGA-DB-5274-01	2	Glioma	Oligoastrocytoma	0.1993	G3	0.268	0.01	45	OAST	Primary	Matched	2	No	Yes	Mayo Clinic - Rochester	DB	1.533333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5275	TCGA-DB-5275-01	3	Glioma	Oligoastrocytoma	0.1438	G3	0.2726	0.22	40	OAST	Primary	Matched	106	No	Yes	Mayo Clinic - Rochester	DB	1.333333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5276	TCGA-DB-5276-01	0	Glioma	Oligoastrocytoma	0.0030	G3	0.2762	0.01	15	OAST	Primary	Matched	8	No	Yes	Mayo Clinic - Rochester	DB	0.5	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5277	TCGA-DB-5277-01	9	Glioma	Astrocytoma	0.7416	G3	0.2819	0.69	37	DIFG	Primary	Matched	248	No	Yes	Mayo Clinic - Rochester	DB	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5278	TCGA-DB-5278-01	2	Glioma	Oligodendroglioma	0.0511	G2	0.2659	0.25	8	ODG	Primary	Matched	6	No	Yes	Mayo Clinic - Rochester	DB	0.266666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5279	TCGA-DB-5279-01	15	Glioma	Oligodendroglioma	0.2112	G2	0.2803	0.08	36	ODG	Primary	Matched	3	No	Yes	Mayo Clinic - Rochester	DB	1.2	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5280	TCGA-DB-5280-01	0	Glioma	Oligoastrocytoma	0.0285	G2	0.2732	0.03	25	OAST	Primary	Matched	1	No	Yes	Mayo Clinic - Rochester	DB	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-5281	TCGA-DB-5281-01	6	Glioma	Oligoastrocytoma	0.3117	G3	0.2716	0.02	51	OAST	Primary	Matched	173	No	Yes	Mayo Clinic - Rochester	DB	1.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4X9	TCGA-DB-A4X9-01	4	Glioma	Oligoastrocytoma	0.0957	G2	0.3146	0	23	OAST	Primary	Matched	3	Yes	No	Mayo Clinic - Rochester	DB	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XA	TCGA-DB-A4XA-01	2	Glioma	Oligoastrocytoma	0.0516	G2	0.306	0	16	OAST	Primary	Matched	7	Yes	No	Mayo Clinic - Rochester	DB	0.533333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XB	TCGA-DB-A4XB-01	0	Glioma	Astrocytoma	0.0512	G3	0.3091	0.07	31	DIFG	Primary	Matched	20	Yes	No	Mayo Clinic - Rochester	DB	1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XC	TCGA-DB-A4XC-01	0	Glioma	Oligoastrocytoma	0.0225	G2	0.3289	0.08	19	OAST	Primary	Matched	30	Yes	No	Mayo Clinic - Rochester	DB	0.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XD	TCGA-DB-A4XD-01	0	Glioma	Astrocytoma	0.0465	G3	0.3121	0.01	33	DIFG	Primary	Matched	9	Yes	No	Mayo Clinic - Rochester	DB	1.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XE	TCGA-DB-A4XE-01	5	Glioma	Oligoastrocytoma	0.2011	G3	0.2953	0	24	OAST	Primary	Matched	15	Yes	No	Mayo Clinic - Rochester	DB	0.8	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XF	TCGA-DB-A4XF-01	0	Glioma	Astrocytoma	0.0549	G3	0.2994	0.07	28	DIFG	Primary	Matched	26	Yes	No	Mayo Clinic - Rochester	DB	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XG	TCGA-DB-A4XG-01	4	Glioma	Oligodendroglioma	0.0776	G3	0.3259	0.17	21	ODG	Primary	Matched	3	Yes	No	Mayo Clinic - Rochester	DB	0.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A4XH	TCGA-DB-A4XH-01	2	Glioma	Oligoastrocytoma	0.0859	G2	0.3094	0.06	39	OAST	Primary	Matched	16	Yes	No	Mayo Clinic - Rochester	DB	1.3	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64L	TCGA-DB-A64L-01	13	Glioma	Oligodendroglioma	0.1351	G2	0.298	0.07	75	ODG	Primary	Matched	9	Yes	No	Mayo Clinic - Rochester	DB	2.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64O	TCGA-DB-A64O-01	8	Glioma	Oligoastrocytoma	0.2045	G2	0.3045	0	21	OAST	Primary	Matched	19	Yes	No	Mayo Clinic - Rochester	DB	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64P	TCGA-DB-A64P-01	3	Glioma	Oligodendroglioma	0.0635	G3	0.2945	0.01	26	ODG	Primary	Matched	9	Yes	No	Mayo Clinic - Rochester	DB	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64Q	TCGA-DB-A64Q-01	3	Glioma	Oligoastrocytoma	0.0882	G2	0.3118	0.04	19	OAST	Primary	Matched	7	Yes	No	Mayo Clinic - Rochester	DB	0.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64R	TCGA-DB-A64R-01	2	Glioma	Oligodendroglioma	0.0511	G2	0.3077	0	15	ODG	Primary	Matched	3	Yes	No	Mayo Clinic - Rochester	DB	0.5	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64S	TCGA-DB-A64S-01	0	Glioma	Oligoastrocytoma	0.0000	G2	0.3057	0	12	OAST	Primary	Matched	2	Yes	No	Mayo Clinic - Rochester	DB	0.4	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64U	TCGA-DB-A64U-01	2	Glioma	Oligoastrocytoma	0.0518	G2	0.3034	0.01	10	OAST	Primary	Matched	4	Yes	No	Mayo Clinic - Rochester	DB	0.333333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64V	TCGA-DB-A64V-01	2	Glioma	Oligodendroglioma	0.0768	G2	0.3035	0	29	ODG	Primary	Matched	9	Yes	No	Mayo Clinic - Rochester	DB	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64W	TCGA-DB-A64W-01	5	Glioma	Oligoastrocytoma	0.1237	G3	0.3127	0	40	OAST	Primary	Matched	10	Yes	No	Mayo Clinic - Rochester	DB	1.333333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A64X	TCGA-DB-A64X-01	0	Glioma	Astrocytoma	0.0653	G3	0.3072	0	65	DIFG	Primary	Matched	48	Yes	No	Mayo Clinic - Rochester	DB	2.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A75K	TCGA-DB-A75K-01	2	Glioma	Oligoastrocytoma	0.0623	G3	0.3281	0	35	OAST	Primary	Matched	10	Yes	No	Mayo Clinic - Rochester	DB	1.166666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A75L	TCGA-DB-A75L-01	4	Glioma	Astrocytoma	0.1127	G3	0.3292	0.04	37	DIFG	Primary	Matched	29	Yes	No	Mayo Clinic - Rochester	DB	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A75M	TCGA-DB-A75M-01	1	Glioma	Astrocytoma	0.0158	G2	0.3329	0.02	25	DIFG	Primary	Matched	9	Yes	No	Mayo Clinic - Rochester	DB	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A75O	TCGA-DB-A75O-01	2	Glioma	Astrocytoma	0.0958	G3	0.3276	0	15	DIFG	Primary	Matched	58	Yes	No	Mayo Clinic - Rochester	DB	0.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DB-A75P	TCGA-DB-A75P-01	2	Glioma	Astrocytoma	0.0483	G2	0.3294	0	5	DIFG	Primary	Matched	4	Yes	No	Mayo Clinic - Rochester	DB	0.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-5140	TCGA-DH-5140-01	13	Glioma	Oligoastrocytoma	0.1768	G3	0.2629	0.32	26	OAST	Primary	Matched	94	No	Yes	University of Florida	DH	0.9	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-5141	TCGA-DH-5141-01	2	Glioma	Oligodendroglioma	0.0516	G3	0.2583	0.02	26	ODG	Primary	Matched	4	No	Yes	University of Florida	DH	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-5142	TCGA-DH-5142-01	5	Glioma	Astrocytoma	0.0834	G3	0.2682	0.03	34	DIFG	Primary	Matched	31	No	Yes	University of Florida	DH	1.133333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-5143	TCGA-DH-5143-01	1	Glioma	Oligoastrocytoma	0.0000	G3	0.2646	0	27	OAST	Primary	Matched	8	No	Yes	University of Florida	DH	0.9	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-5144	TCGA-DH-5144-01	2	Glioma	Oligodendroglioma	0.0517	G3	0.2628	0.14	34	ODG	Primary	Matched	6	No	Yes	University of Florida	DH	1.166666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A669	TCGA-DH-A669-01	26	Glioma	Oligodendroglioma	0.4917	G3	0.323	0.16	51	ODG	Primary	Matched	148	No	Yes	University of Florida	DH	1.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A66B	TCGA-DH-A66B-01	10	Glioma	Astrocytoma	0.2800	G3	0.3027	0.01	43	DIFG	Primary	Matched	51	No	Yes	University of Florida	DH	1.433333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A66D	TCGA-DH-A66D-01	4	Glioma	Astrocytoma	0.1089	G3	0.312	0.01	43	DIFG	Primary	Matched	15	No	Yes	University of Florida	DH	1.433333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A66F	TCGA-DH-A66F-01	2	Glioma	Oligodendroglioma	0.0511	G2	0.3079	0.05	18	ODG	Primary	Matched	2	Yes	No	University of Florida	DH	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A66G	TCGA-DH-A66G-01	5	Glioma	Oligodendroglioma	0.1545	G3	0.3154	0.03	33	ODG	Primary	Matched	33	Yes	No	University of Florida	DH	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A7UR	TCGA-DH-A7UR-01	3	Glioma	Oligodendroglioma	0.0651	G3	0.3079	0.07	58	ODG	Primary	Matched	12	No	Yes	University of Florida	DH	1.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A7US	TCGA-DH-A7US-01	2	Glioma	Oligodendroglioma	0.0612	G2	0.2996	0	29	ODG	Primary	Matched	2	Yes	No	University of Florida	DH	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A7UT	TCGA-DH-A7UT-01	7	Glioma	Astrocytoma	0.1878	G3	0.3253	0.01	19	DIFG	Primary	Matched	21	Yes	No	University of Florida	DH	0.633333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A7UU	TCGA-DH-A7UU-01	4	Glioma	Astrocytoma	0.1167	G3	0.3194	0.07	42	DIFG	Primary	Matched	38	Yes	No	University of Florida	DH	1.4	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DH-A7UV	TCGA-DH-A7UV-01	2	Glioma	Astrocytoma	0.0804	G3	0.3082	0	32	DIFG	Primary	Matched	12	Yes	No	University of Florida	DH	1.033333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5847	TCGA-DU-5847-01	7	Glioma	Astrocytoma	0.1966	G3	0.2986	0.05	35	DIFG	Primary	Matched	32	Yes	No	Henry Ford Hospital	DU	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5849	TCGA-DU-5849-01	3	Glioma	Oligodendroglioma	0.1046	G2	0.2822	0.02	31	ODG	Primary	Matched	6	Yes	No	Henry Ford Hospital	DU	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5851	TCGA-DU-5851-01	0	Glioma	Oligoastrocytoma	0.0543	G3	0.2961	0	20	OAST	Primary	Matched	23	Yes	No	Henry Ford Hospital	DU	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5852	TCGA-DU-5852-01	6	Glioma	Oligoastrocytoma	0.1319	G3	0.2992	0	65	OAST	Primary	Matched	53	No	Yes	Henry Ford Hospital	DU	2.166666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5853	TCGA-DU-5853-01	0	Glioma	Oligoastrocytoma	0.0961	G2	0.2998	0.01	17	OAST	Primary	Matched	24	Yes	No	Henry Ford Hospital	DU	0.566666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5854	TCGA-DU-5854-01	7	Glioma	Astrocytoma	0.1652	G3	0.2846	0	42	DIFG	Primary	Matched	66	Yes	No	Henry Ford Hospital	DU	1.4	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5855	TCGA-DU-5855-01	1	Glioma	Oligoastrocytoma	0.1019	G3	0.2913	0	46	OAST	Primary	Matched	68	Yes	No	Henry Ford Hospital	DU	1.533333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5870	TCGA-DU-5870-01		Glioma	Oligodendroglioma	0.0879	G2	0.2838	0.03	13	ODG	Primary	Matched	6	No	Yes	Henry Ford Hospital	DU	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5871	TCGA-DU-5871-01	1	Glioma	Oligoastrocytoma	0.1054	G2	0.2859	0	29	OAST	Primary	Matched	85	Yes	No	Henry Ford Hospital	DU	0.966666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5872	TCGA-DU-5872-01	1	Glioma	Oligoastrocytoma	0.0911	G2	0.3001	0	25	OAST	Primary	Matched	9	Yes	No	Henry Ford Hospital	DU	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-5874	TCGA-DU-5874-01	2	Glioma	Oligodendroglioma	0.0663	G2	0.3014	0.02	37	ODG	Primary	Matched	21	Yes	No	Henry Ford Hospital	DU	1.233333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6392	TCGA-DU-6392-01	2	Glioma	Astrocytoma	0.0665	G3	0.5506	8.57	10857	DIFG	Primary	Matched	8	No	Yes	Henry Ford Hospital	DU	363.4333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6393	TCGA-DU-6393-01	8	Glioma	Oligodendroglioma	0.1634	G3	0.3022	0.02	27	ODG	Primary	Matched	4	No	Yes	Henry Ford Hospital	DU	0.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6394	TCGA-DU-6394-01	2	Glioma	Oligodendroglioma	0.0513	G3	0.2917	0	31	ODG	Primary	Matched	8	No	Yes	Henry Ford Hospital	DU	1.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6395	TCGA-DU-6395-01	3	Glioma	Oligoastrocytoma	0.0958	G2	0.2954	0	22	OAST	Primary	Matched	27	No	Yes	Henry Ford Hospital	DU	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6396	TCGA-DU-6396-01	2	Glioma	Oligoastrocytoma	0.1097	G3	0.2915	0	36	OAST	Primary	Matched	62	No	Yes	Henry Ford Hospital	DU	1.2	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6397	TCGA-DU-6397-01	2	Glioma	Oligodendroglioma	0.0758	G3	0.2962	0.16	34	ODG	Primary	Matched	12	No	Yes	Henry Ford Hospital	DU	1.166666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6399	TCGA-DU-6399-01	1	Glioma	Oligodendroglioma	0.1031	G2	0.303	0	45	ODG	Primary	Matched	24	No	Yes	Henry Ford Hospital	DU	1.5	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6400	TCGA-DU-6400-01	3	Glioma	Oligodendroglioma	0.0840	G2	0.2966	0	43	ODG	Primary	Matched	3	No	Yes	Henry Ford Hospital	DU	1.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6401	TCGA-DU-6401-01	2	Glioma	Oligodendroglioma	0.1286	G2	0.2918	0	24	ODG	Primary	Matched	22	No	Yes	Henry Ford Hospital	DU	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6402	TCGA-DU-6402-01	5	Glioma	Astrocytoma	0.1577	G3	0.2903	0.02	43	DIFG	Primary	Matched	69	No	Yes	Henry Ford Hospital	DU	1.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6403	TCGA-DU-6403-01	4	Glioma	Oligoastrocytoma	0.1223	G3	0.2843	0	54	OAST	Primary	Matched	50	No	Yes	Henry Ford Hospital	DU	1.8	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6404	TCGA-DU-6404-01	2	Glioma	Oligodendroglioma	0.0699	G3	0.2898	0	13	ODG	Primary	Matched	4	No	Yes	Henry Ford Hospital	DU	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6405	TCGA-DU-6405-01	4	Glioma	Astrocytoma	0.1372	G3	0.2937	0.11	49	DIFG	Primary	Matched	55	No	Yes	Henry Ford Hospital	DU	1.633333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6406	TCGA-DU-6406-01	8	Glioma	Oligoastrocytoma	0.1465	G3	0.3013	0	5	OAST	Primary	Matched	54	No	Yes	Henry Ford Hospital	DU	0.166666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6407	TCGA-DU-6407-01	7	Glioma	Oligodendroglioma	0.1798	G2	0.2971	0.21	21	ODG	Primary	Matched	55	No	Yes	Henry Ford Hospital	DU	0.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6408	TCGA-DU-6408-01	1	Glioma	Oligodendroglioma	0.1017	G3	0.3029	0	25	ODG	Primary	Matched	20	No	Yes	Henry Ford Hospital	DU	0.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6410	TCGA-DU-6410-01	6	Glioma	Oligodendroglioma	0.1658	G3	0.3115	0.12	39	ODG	Primary	Matched	9	Yes	No	Henry Ford Hospital	DU	1.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-6542	TCGA-DU-6542-01	1	Glioma	Oligoastrocytoma	0.1302	G3	0.3062	0.04	22	OAST	Primary	Matched	184	Yes	No	Henry Ford Hospital	DU	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7006	TCGA-DU-7006-01	6	Glioma	Astrocytoma	0.2019	G3	0.3065	0	59	DIFG	Primary	Matched	54	No	Yes	Henry Ford Hospital	DU	1.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7007	TCGA-DU-7007-01	2	Glioma	Astrocytoma	0.3075	G2	0.3159	0.12	35	DIFG	Primary	Matched	22	No	Yes	Henry Ford Hospital	DU	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7008	TCGA-DU-7008-01	0	Glioma	Oligodendroglioma	0.0847	G2	0.3056	0	28	ODG	Primary	Matched	77	No	Yes	Henry Ford Hospital	DU	0.933333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7009	TCGA-DU-7009-01	4	Glioma	Oligodendroglioma	0.0930	G2	0.3058	0	19	ODG	Primary	Matched	5	No	Yes	Henry Ford Hospital	DU	0.666666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7010	TCGA-DU-7010-01	18	Glioma	Astrocytoma	0.4690	G3	0.3135	0.01	84	DIFG	Primary	Matched	154	No	Yes	Henry Ford Hospital	DU	2.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7011	TCGA-DU-7011-01	2	Glioma	Oligoastrocytoma	0.0003	G2	0.3028	0	17	OAST	Primary	Matched	4	No	Yes	Henry Ford Hospital	DU	0.566666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7012	TCGA-DU-7012-01	7	Glioma	Astrocytoma	0.1997	G3	0.3339	0	48	DIFG	Primary	Matched	26	No	Yes	Henry Ford Hospital	DU	1.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7013	TCGA-DU-7013-01	8	Glioma	Astrocytoma	0.2122	G3	0.3016	0.03	36	DIFG	Primary	Matched	22	No	Yes	Henry Ford Hospital	DU	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7014	TCGA-DU-7014-01	4	Glioma	Oligodendroglioma	0.1397	G2	0.3225	0	0	ODG	Primary	Matched	36	No	Yes	Henry Ford Hospital	DU	0	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7015	TCGA-DU-7015-01	3	Glioma	Oligodendroglioma	0.1195	G2	0.3113	0.03	31	ODG	Primary	Matched	40	No	Yes	Henry Ford Hospital	DU	1.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7018	TCGA-DU-7018-01	6	Glioma	Oligodendroglioma	0.1654	G3	0.3024	0	34	ODG	Primary	Matched	14	No	Yes	Henry Ford Hospital	DU	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7019	TCGA-DU-7019-01	1	Glioma	Oligoastrocytoma	0.0491		0.32	0	33	OAST	Primary	Matched	39	Yes	No	Henry Ford Hospital	DU	1.1	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7290	TCGA-DU-7290-01	7	Glioma	Astrocytoma	0.2006	G3	0.2983	0	32	DIFG	Primary	Matched	27	No	Yes	Henry Ford Hospital	DU	1.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7292	TCGA-DU-7292-01	4	Glioma	Astrocytoma	0.1216	G3	0.2991	0.02	40	DIFG	Primary	Matched	30	No	Yes	Henry Ford Hospital	DU	1.3	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7294	TCGA-DU-7294-01	4	Glioma	Oligodendroglioma	0.1159	G2	0.3004	0	447	ODG	Primary	Matched	4	No	Yes	Henry Ford Hospital	DU	15	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7298	TCGA-DU-7298-01	4	Glioma	Astrocytoma	0.2009	G3	0.3159	0.01	296	DIFG	Primary	Matched	37	No	Yes	Henry Ford Hospital	DU	9.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7299	TCGA-DU-7299-01	3	Glioma	Astrocytoma	0.0754	G3	0.3023	0.02	32	DIFG	Primary	Matched	52	No	Yes	Henry Ford Hospital	DU	1.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7300	TCGA-DU-7300-01	4	Glioma	Oligodendroglioma	0.0801	G3	0.3353	0	49	ODG	Primary	Matched	19	No	Yes	Henry Ford Hospital	DU	1.633333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7301	TCGA-DU-7301-01	1	Glioma	Oligodendroglioma	0.1108	G2	0.3472	0.05	26	ODG	Primary	Matched	16	No	Yes	Henry Ford Hospital	DU	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7302	TCGA-DU-7302-01	4	Glioma	Oligodendroglioma	0.1351	G3	0.3434	0.09	47	ODG	Primary	Matched	12	No	Yes	Henry Ford Hospital	DU	1.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7304	TCGA-DU-7304-01	3	Glioma	Oligoastrocytoma	0.1130	G3	0.3455	0.12	30	OAST	Primary	Matched	36	No	Yes	Henry Ford Hospital	DU	1	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7306	TCGA-DU-7306-01	2	Glioma	Oligoastrocytoma	0.1030	G2	0.3466	0	58	OAST	Primary	Matched	32	No	Yes	Henry Ford Hospital	DU	1.9	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-7309	TCGA-DU-7309-01	0	Glioma	Oligodendroglioma	0.0700	G3	0.3361	0	39	ODG	Primary	Matched	12	Yes	No	Henry Ford Hospital	DU	1.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8158	TCGA-DU-8158-01	11	Glioma	Astrocytoma	0.4141	G3	0.345	0	40	DIFG	Primary	Matched	42	No	Yes	Henry Ford Hospital	DU	1.333333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8161	TCGA-DU-8161-01	9	Glioma	Oligoastrocytoma	0.2640	G3	0.3379	0	36	OAST	Primary	Matched	43	No	Yes	Henry Ford Hospital	DU	1.2	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8162	TCGA-DU-8162-01	3	Glioma	Oligoastrocytoma	0.0095	G3	0.2975	0.1	22	OAST	Primary	Matched	28	Yes	No	Henry Ford Hospital	DU	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8163	TCGA-DU-8163-01	2	Glioma	Oligoastrocytoma	0.0544	G3	0.3338	0.05	12	OAST	Primary	Matched	16	Yes	No	Henry Ford Hospital	DU	0.433333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8164	TCGA-DU-8164-01	2	Glioma	Oligodendroglioma	0.0527	G2	0.342	0	33	ODG	Primary	Matched	3	Yes	No	Henry Ford Hospital	DU	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8165	TCGA-DU-8165-01	26	Glioma	Oligodendroglioma	0.4042	G3	0.3305	0	63	ODG	Primary	Matched	39	Yes	No	Henry Ford Hospital	DU	2.066666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8166	TCGA-DU-8166-01	3	Glioma	Oligoastrocytoma	0.0704	G2	0.317	0	27	OAST	Primary	Matched	19	Yes	No	Henry Ford Hospital	DU	0.9	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8167	TCGA-DU-8167-01	5	Glioma	Oligoastrocytoma	0.1821	G2	0.3418	0	50	OAST	Primary	Matched	78	Yes	No	Henry Ford Hospital	DU	1.666666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-8168	TCGA-DU-8168-01	2	Glioma	Oligodendroglioma	0.1758	G3	0.3378	0	59	ODG	Primary	Matched	19	Yes	No	Henry Ford Hospital	DU	1.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TP	TCGA-DU-A5TP-01	1	Glioma	Astrocytoma	0.0269	G3	0.3051	0.05	29	DIFG	Primary	Matched	80	Yes	No	Henry Ford Hospital	DU	0.933333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TR	TCGA-DU-A5TR-01	5	Glioma	Oligoastrocytoma	0.0981	G2	0.3103	0.01	40	OAST	Primary	Matched	11	Yes	No	Henry Ford Hospital	DU	1.333333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TS	TCGA-DU-A5TS-01	2	Glioma	Oligodendroglioma	0.1499	G2	0.3178	0.01	35	ODG	Primary	Matched	49	Yes	No	Henry Ford Hospital	DU	1.2	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TT	TCGA-DU-A5TT-01	30	Glioma	Oligodendroglioma	0.2700	G3	0.3051	0.01	45	ODG	Primary	Matched	38	Yes	No	Henry Ford Hospital	DU	1.5	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TU	TCGA-DU-A5TU-01	3	Glioma	Astrocytoma	0.2210	G2	0.3018	0.01	41	DIFG	Primary	Matched	32	Yes	No	Henry Ford Hospital	DU	1.366666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TW	TCGA-DU-A5TW-01	4	Glioma	Astrocytoma	0.1273	G3	0.3286	0.05	45	DIFG	Primary	Matched	34	Yes	No	Henry Ford Hospital	DU	1.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A5TY	TCGA-DU-A5TY-01	13	Glioma	Astrocytoma	0.2368	G3	0.3033	0.12	49	DIFG	Primary	Matched	200	Yes	No	Henry Ford Hospital	DU	1.666666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A6S2	TCGA-DU-A6S2-01	2	Glioma	Oligodendroglioma	0.0517	G2	0.3401	0	14	ODG	Primary	Matched	2	Yes	No	Henry Ford Hospital	DU	0.466666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A6S3	TCGA-DU-A6S3-01	2	Glioma	Oligodendroglioma	0.0513	G2	0.3307	0.02	29	ODG	Primary	Matched	8	Yes	No	Henry Ford Hospital	DU	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A6S6	TCGA-DU-A6S6-01	2	Glioma	Oligoastrocytoma	0.1191	G2	0.331	0	15	OAST	Primary	Matched	5	No	Yes	Henry Ford Hospital	DU	0.5	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A6S7	TCGA-DU-A6S7-01	6	Glioma	Astrocytoma	0.0958	G3	0.3117	0.03	28	DIFG	Primary	Matched	25	Yes	No	Henry Ford Hospital	DU	0.933333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A6S8	TCGA-DU-A6S8-01	7	Glioma	Oligodendroglioma	0.2398	G3	0.3299	0.02	53	ODG	Primary	Matched	12	Yes	No	Henry Ford Hospital	DU	1.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A76K	TCGA-DU-A76K-01	10	Glioma	Oligodendroglioma	0.2170	G2	0.3053	0.05	49	ODG	Primary	Matched	30	No	Yes	Henry Ford Hospital	DU	1.633333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A76L	TCGA-DU-A76L-01	8	Glioma	Oligodendroglioma	0.1626	G3	0.3227	0	37	ODG	Primary	Matched	29	No	Yes	Henry Ford Hospital	DU	1.2	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A76O	TCGA-DU-A76O-01	2	Glioma	Astrocytoma	0.0707	G2		0.01	25	DIFG	Primary	Matched	16	Yes	No	Henry Ford Hospital	DU	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A76R	TCGA-DU-A76R-01	3	Glioma	Oligodendroglioma	0.0863	G3	0.3275	0.02	38	ODG	Primary	Matched	7	No	Yes	Henry Ford Hospital	DU	1.266666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7T6	TCGA-DU-A7T6-01	15	Glioma	Oligodendroglioma	0.2029	G3	0.3107	0.01	108	ODG	Primary	Matched	94	No	Yes	Henry Ford Hospital	DU	3.666666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7T8	TCGA-DU-A7T8-01	1	Glioma	Oligoastrocytoma	0.1408	G3	0.3095	0	16	OAST	Primary	Matched	16	No	Yes	Henry Ford Hospital	DU	0.533333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TA	TCGA-DU-A7TA-01	10	Glioma	Oligodendroglioma	0.3239	G2	0.2979	0.01	39	ODG	Primary	Matched	123	No	Yes	Henry Ford Hospital	DU	1.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TB	TCGA-DU-A7TB-01	1	Glioma	Oligodendroglioma	0.0384	G2	0.2925	0.03	30	ODG	Primary	Matched	2	Yes	No	Henry Ford Hospital	DU	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TC	TCGA-DU-A7TC-01	3	Glioma	Astrocytoma	0.1171	G2	0.3255	0	25	DIFG	Primary	Matched	156	Yes	No	Henry Ford Hospital	DU	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TD	TCGA-DU-A7TD-01	6	Glioma	Oligoastrocytoma	0.1541	G3	0.3146	0.02	37	OAST	Primary	Matched	46	Yes	No	Henry Ford Hospital	DU	1.233333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TG	TCGA-DU-A7TG-01	2	Glioma	Oligodendroglioma	0.0103	G2	0.3196	0	9	ODG	Primary	Matched	5	No	Yes	Henry Ford Hospital	DU	0.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TI	TCGA-DU-A7TI-01	1	Glioma	Astrocytoma	0.0660	G3	0.331	0.03	0	DIFG	Primary	Matched	44	No	Yes	Henry Ford Hospital	DU	0	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-DU-A7TJ	TCGA-DU-A7TJ-01	5	Glioma	Astrocytoma	0.1760	G3	0.3345	0.05	37	DIFG	Primary	Matched	88	Yes	No	Henry Ford Hospital	DU	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5302	TCGA-E1-5302-01	1	Glioma	Astrocytoma	0.1550	G3	0.2649	0.04	30	DIFG	Primary	Matched	49	No	Yes	Duke	E1	1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5303	TCGA-E1-5303-01	2	Glioma	Astrocytoma	0.0262	G3	0.2619	0.01	29	DIFG	Primary	Matched	22	No	Yes	Duke	E1	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5304	TCGA-E1-5304-01	22	Glioma	Astrocytoma	0.5510	G3	0.2753	0.47	31	DIFG	Primary	Matched	618	No	Yes	Duke	E1	1.033333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5305	TCGA-E1-5305-01	2	Glioma	Astrocytoma	0.1584	G3	0.3067	0.01	28	DIFG	Primary	Matched	37	No	Yes	Duke	E1	0.933333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5307	TCGA-E1-5307-01	7	Glioma	Astrocytoma	0.1535	G3	0.3001	0	63	DIFG	Primary	Matched	63	No	Yes	Duke	E1	2.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5311	TCGA-E1-5311-01	3	Glioma	Oligodendroglioma	0.0898	G3	0.2577	0.02	17	ODG	Primary	Matched	5	No	Yes	Duke	E1	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5318	TCGA-E1-5318-01	2	Glioma	Oligodendroglioma	0.0716	G2	0.267	0.06	38	ODG	Primary	Matched	50	No	Yes	Duke	E1	1.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5319	TCGA-E1-5319-01	2	Glioma	Oligodendroglioma	0.0606	G2	0.3071	0.01	34	ODG	Primary	Matched	6	No	Yes	Duke	E1	1.133333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-5322	TCGA-E1-5322-01	3	Glioma	Oligoastrocytoma	0.1229	G2	0.2614	0.16	25	OAST	Primary	Matched	25	No	Yes	Duke	E1	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YD	TCGA-E1-A7YD-01	19	Glioma	Astrocytoma	0.5030	G3	0.3261	0.04	51	DIFG	Primary	Matched	96	No	Yes	Duke	E1	1.666666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YE	TCGA-E1-A7YE-01	4	Glioma	Astrocytoma	0.1775	G3	0.3292	0	60	DIFG	Primary	Matched	53	No	Yes	Duke	E1	2.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YH	TCGA-E1-A7YH-01	0	Glioma	Astrocytoma	0.0257	G3	0.3282	0	25	DIFG	Primary	Matched	4	No	Yes	Duke	E1	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YI	TCGA-E1-A7YI-01	3	Glioma	Astrocytoma	0.1653	G3	0.3294	0	43	DIFG	Primary	Matched	74	No	Yes	Duke	E1	1.466666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YJ	TCGA-E1-A7YJ-01	9	Glioma	Astrocytoma	0.1619	G3	0.3257	0.04	33	DIFG	Primary	Matched	47	No	Yes	Duke	E1	1.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YK	TCGA-E1-A7YK-01	7	Glioma	Astrocytoma	0.0414	G3	0.3297	0	50	DIFG	Primary	Matched	37	No	Yes	Duke	E1	1.666666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YL	TCGA-E1-A7YL-01	11	Glioma	Astrocytoma	0.2237	G3	0.3183	0.04	52	DIFG	Primary	Matched	138	No	Yes	Duke	E1	1.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YM	TCGA-E1-A7YM-01	6	Glioma	Astrocytoma	0.1535	G3	0.3181	0	35	DIFG	Primary	Matched	25	No	Yes	Duke	E1	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YN	TCGA-E1-A7YN-01	5	Glioma	Astrocytoma	0.1480	G3	0.3204	0	53	DIFG	Primary	Matched	35	No	Yes	Duke	E1	1.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YO	TCGA-E1-A7YO-01	2	Glioma	Oligodendroglioma	0.0511	G3	0.321	0	29	ODG	Primary	Matched	5	No	Yes	Duke	E1	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YQ	TCGA-E1-A7YQ-01	28	Glioma	Oligodendroglioma	0.6536	G3	0.3293	0.15	34	ODG	Primary	Matched	30	No	Yes	Duke	E1	1.133333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YS	TCGA-E1-A7YS-01	24	Glioma	Oligodendroglioma	0.5579	G3	0.325	0.23	49	ODG	Primary	Matched	5	No	Yes	Duke	E1	1.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YU	TCGA-E1-A7YU-01	0	Glioma	Oligoastrocytoma	0.0404	G3	0.3198	0	20	OAST	Primary	Matched	28	No	Yes	Duke	E1	0.666666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YV	TCGA-E1-A7YV-01	10	Glioma	Oligoastrocytoma	0.2291	G3	0.321	0.04	39	OAST	Primary	Matched	27	No	Yes	Duke	E1	1.3	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YW	TCGA-E1-A7YW-01	2	Glioma	Oligoastrocytoma	0.0623	G2	0.3285	0	19	OAST	Primary	Matched	15	No	Yes	Duke	E1	0.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7YY	TCGA-E1-A7YY-01	2	Glioma	Oligodendroglioma	0.0001	G2	0.3106	0	8	ODG	Primary	Matched	5	No	Yes	Duke	E1	0.266666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7Z2	TCGA-E1-A7Z2-01	7	Glioma	Oligodendroglioma	0.1950	G2	0.3159	0	29	ODG	Primary	Matched	130	No	Yes	Duke	E1	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7Z3	TCGA-E1-A7Z3-01	1	Glioma	Astrocytoma	0.0243	G2	0.3266	0	26	DIFG	Primary	Matched	11	No	Yes	Duke	E1	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7Z4	TCGA-E1-A7Z4-01	1	Glioma	Astrocytoma	0.0799	G2	0.3246	0	18	DIFG	Primary	Matched	23	No	Yes	Duke	E1	0.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-E1-A7Z6	TCGA-E1-A7Z6-01	1	Glioma	Astrocytoma	0.0260	G2	0.3107	0	17	DIFG	Primary	Matched	12	No	Yes	Duke	E1	0.566666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-EZ-7264	TCGA-EZ-7264-01	5	Glioma	Oligodendroglioma	0.1683	G2	0.3039	0	29	ODG	Primary	Matched	11	Yes	No	UNC	EZ	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-F6-A8O3	TCGA-F6-A8O3-01	4	Glioma	Oligodendroglioma	0.1161	G2	0.3289	0	20	ODG	Primary	Matched	4	Yes	No	Asterand	F6	0.666666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-F6-A8O4	TCGA-F6-A8O4-01	0	Glioma	Astrocytoma	0.0490	G2	0.3305	0	29	DIFG	Primary	Matched	9	Yes	No	Asterand	F6	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-5962	TCGA-FG-5962-01	3	Glioma	Oligodendroglioma	0.2635	G3	0.3002	0.01	37	ODG	Primary	Matched	2	No	Yes	Case Western	FG	1.233333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-5963	TCGA-FG-5963-01	5	Glioma	Astrocytoma	0.1311	G3	0.2997	0.18	27	DIFG	Primary	Matched	391	No	Yes	Case Western	FG	0.9	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-5964	TCGA-FG-5964-01	5	Glioma	Oligodendroglioma	0.1760	G2	0.2944	0.02	38	ODG	Primary	Matched	6	No	Yes	Case Western	FG	1.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-5965	TCGA-FG-5965-01	2	Glioma	Oligoastrocytoma	0.0819	G2	0.2951	0	40	OAST	Primary	Matched	27	No	Yes	Case Western	FG	1.333333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-6688	TCGA-FG-6688-01	4	Glioma	Astrocytoma	0.1371	G3	0.3084	0	58	DIFG	Primary	Matched	15	Yes	No	Case Western	FG	1.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-6689	TCGA-FG-6689-01	3	Glioma	Astrocytoma	0.0650	G2	0.3059	0	24	DIFG	Primary	Matched	8	Yes	No	Case Western	FG	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-6690	TCGA-FG-6690-01	0	Glioma	Oligodendroglioma	0.0377	G2	0.3072	0	32	ODG	Primary	Matched	17	Yes	No	Case Western	FG	1.066666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-6691	TCGA-FG-6691-01	3	Glioma	Astrocytoma	0.0931	G2	0.2903	0	17	DIFG	Primary	Matched	15	Yes	No	Case Western	FG	0.566666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-6692	TCGA-FG-6692-01	7	Glioma	Oligodendroglioma	0.1420	G3	0.2976	0	63	ODG	Primary	Matched	36	Yes	No	Case Western	FG	2.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-7634	TCGA-FG-7634-01	2	Glioma	Oligodendroglioma	0.3352	G2	0.3424	0	16	ODG	Primary	Matched	2	Yes	No	Case Western	FG	0.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-7636	TCGA-FG-7636-01	3	Glioma	Astrocytoma	0.1064	G3	0.3321	0	40	DIFG	Primary	Matched	111	Yes	No	Case Western	FG	1.266666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-7637	TCGA-FG-7637-01		Glioma	Oligoastrocytoma		G2	0.3339	0.07	29	OAST	Primary	Matched	9	Yes	No	Case Western	FG	0.966666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-7638	TCGA-FG-7638-01	2	Glioma	Oligodendroglioma	0.0512	G3	0.3535	0	14	ODG	Primary	Matched	10	Yes	No	Case Western	FG	0.466666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-7641	TCGA-FG-7641-01	3	Glioma	Oligodendroglioma	0.0849	G2	0.3328	0	26	ODG	Primary	Matched	5	Yes	No	Case Western	FG	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-7643	TCGA-FG-7643-01	7	Glioma	Oligoastrocytoma	0.0765	G2	0.3356	0	47	OAST	Primary	Matched	18	Yes	No	Case Western	FG	1.566666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8181	TCGA-FG-8181-01	0	Glioma	Oligoastrocytoma	0.0000	G3	0.3245	0.04	2	OAST	Primary	Matched	0	Yes	No	Case Western	FG	0.066666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8182	TCGA-FG-8182-01	2	Glioma	Oligodendroglioma	0.0195	G2	0.3007	0.05	29	ODG	Primary	Matched	21	Yes	No	Case Western	FG	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8185	TCGA-FG-8185-01	1	Glioma	Astrocytoma	0.0540	G3	0.3305	0	36	DIFG	Primary	Matched	24	Yes	No	Case Western	FG	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8186	TCGA-FG-8186-01	2	Glioma	Oligoastrocytoma	0.0749	G3	0.3213	0	32	OAST	Primary	Matched	5	Yes	No	Case Western	FG	1.1	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8187	TCGA-FG-8187-01	2	Glioma	Oligoastrocytoma	0.0511	G2	0.3327	0	13	OAST	Primary	Matched	3	Yes	No	Case Western	FG	0.433333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8188	TCGA-FG-8188-01	2	Glioma	Oligoastrocytoma	0.0603	G2	0.3307	0	27	OAST	Primary	Matched	13	Yes	No	Case Western	FG	0.933333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8189	TCGA-FG-8189-01		Glioma	Oligodendroglioma	0.0000	G2	0.3082	0	8	ODG	Primary	Matched	0	Yes	No	Case Western	FG	0.266666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-8191	TCGA-FG-8191-01	0	Glioma	Oligodendroglioma	0.0199	G3	0.3244	0.02	23	ODG	Primary	Matched	10	Yes	No	Case Western	FG	0.766666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A4MT	TCGA-FG-A4MT-01	1	Glioma	Oligodendroglioma	0.0670	G2	0.2957	0.02	17	ODG	Primary	Matched	11	Yes	No	Case Western	FG	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A4MU	TCGA-FG-A4MU-01	8	Glioma	Oligoastrocytoma	0.1480	G3	0.3113	0.04	53	OAST	Primary	Matched	33	Yes	No	Case Western	FG	1.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A4MW	TCGA-FG-A4MW-01	7	Glioma	Oligoastrocytoma	0.1680	G3	0.3281	0	60	OAST	Primary	Matched	30	Yes	No	Case Western	FG	1.966666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A4MX	TCGA-FG-A4MX-01	0	Glioma	Astrocytoma	0.0338	G2	0.2943	0.05	25	DIFG	Primary	Matched	29	Yes	No	Case Western	FG	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A4MY	TCGA-FG-A4MY-01	2	Glioma	Oligoastrocytoma	0.2247	G2	0.3172	0	27	OAST	Primary	Matched	29	Yes	No	Case Western	FG	0.9	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A60J	TCGA-FG-A60J-01	2	Glioma	Oligoastrocytoma	0.0539	G2	0.3257	0	36	OAST	Primary	Matched	10	Yes	No	Case Western	FG	1.233333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A60K	TCGA-FG-A60K-01	2	Glioma	Oligoastrocytoma	0.0516	G2	0.3046	0.05	25	OAST	Primary	Matched	3	Yes	No	Case Western	FG	0.8	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A60L	TCGA-FG-A60L-01	3	Glioma	Astrocytoma	0.1080	G2	0.3126	0.04	25	DIFG	Primary	Matched	28	Yes	No	Case Western	FG	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A6IZ	TCGA-FG-A6IZ-01	3	Glioma	Oligodendroglioma	0.1503	G2	0.3011	0.1	58	ODG	Primary	Matched	4	Yes	No	Case Western	FG	1.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A6J1	TCGA-FG-A6J1-01	4	Glioma	Oligodendroglioma	0.1170	G2	0.3142	0.03	22	ODG	Primary	Matched	2	Yes	No	Case Western	FG	0.733333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A6J3	TCGA-FG-A6J3-01	8	Glioma	Astrocytoma	0.2852	G3	0.3098	0.17	69	DIFG	Primary	Matched	163	Yes	No	Case Western	FG	2.266666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A70Y	TCGA-FG-A70Y-01	0	Glioma	Oligodendroglioma	0.0533	G2	0.3158	0	17	ODG	Primary	Matched	40	Yes	No	Case Western	FG	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A70Z	TCGA-FG-A70Z-01	5	Glioma	Oligoastrocytoma	0.1435	G3	0.3071	0.01	46	OAST	Primary	Matched	78	Yes	No	Case Western	FG	1.533333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A710	TCGA-FG-A710-01	2	Glioma	Oligodendroglioma	0.0517	G2	0.3077	0.07	31	ODG	Primary	Matched	9	Yes	No	Case Western	FG	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A711	TCGA-FG-A711-01	1	Glioma	Oligodendroglioma	0.0625	G2	0.2984	0.03	37	ODG	Primary	Matched	22	Yes	No	Case Western	FG	1.233333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A713	TCGA-FG-A713-01	2	Glioma	Oligoastrocytoma	0.0517	G2	0.3232	0	25	OAST	Primary	Matched	11	Yes	No	Case Western	FG	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A87N	TCGA-FG-A87N-01	2	Glioma	Astrocytoma	0.0728	G3	0.3341	0.03	27	DIFG	Primary	Matched	22	Yes	No	Case Western	FG	0.9	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FG-A87Q	TCGA-FG-A87Q-01	8	Glioma	Astrocytoma	0.1838	G3	0.3257	0	54	DIFG	Primary	Matched	75	Yes	No	Case Western	FG	1.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-FN-7833	TCGA-FN-7833-01	0	Glioma	Oligoastrocytoma	0.0212	G3	0.3294	0	21	OAST	Primary	Matched	5	Yes	No	International Genomics Consortium	FN	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7467	TCGA-HT-7467-01	4	Glioma	Oligodendroglioma	0.0517	G2	0.3082	0	30	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7468	TCGA-HT-7468-01	3	Glioma	Oligodendroglioma	0.0781	G3	0.3085	0.03	15	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.5	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7469	TCGA-HT-7469-01	5	Glioma	Oligodendroglioma	0.2172	G3	0.3254	0.02	29	ODG	Primary	Matched	33	No	Yes	Case Western - St Joes	HT	0.933333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7470	TCGA-HT-7470-01	3	Glioma	Oligodendroglioma	0.0960	G3	0.3411	0	40	ODG	Primary	Matched	74	No	Yes	Case Western - St Joes	HT	1.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7471	TCGA-HT-7471-01	2	Glioma	Oligodendroglioma	0.1497	G3	0.3498	0	17	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7472	TCGA-HT-7472-01	0	Glioma	Oligodendroglioma	0.0189	G2	0.2962	0	17	ODG	Primary	Matched	31	No	Yes	Case Western - St Joes	HT	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7473	TCGA-HT-7473-01	4	Glioma	Oligoastrocytoma	0.1414	G2	0.2863	0.02	19	OAST	Primary	Matched	46	No	Yes	Case Western - St Joes	HT	0.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7474	TCGA-HT-7474-01	2	Glioma	Oligoastrocytoma	0.0536	G2	0.3025	0	22	OAST	Primary	Matched	13	No	Yes	Case Western - St Joes	HT	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7475	TCGA-HT-7475-01	4	Glioma	Oligoastrocytoma	0.1846	G3	0.3106	0.05	48	OAST	Primary	Matched	31	No	Yes	Case Western - St Joes	HT	1.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7476	TCGA-HT-7476-01	3	Glioma	Astrocytoma	0.1799	G2	0.3046	0	36	DIFG	Primary	Matched	39	No	Yes	Case Western - St Joes	HT	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7477	TCGA-HT-7477-01	13	Glioma	Astrocytoma	0.5555	G3	0.324	0.02	40	DIFG	Primary	Matched	417	No	Yes	Case Western - St Joes	HT	1.333333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7478	TCGA-HT-7478-01	2	Glioma	Astrocytoma	0.0865	G2	0.3039	0	26	DIFG	Primary	Matched	12	No	Yes	Case Western - St Joes	HT	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7479	TCGA-HT-7479-01	3	Glioma	Astrocytoma	0.0652	G3	0.3132	0.01	22	DIFG	Primary	Matched	6	No	Yes	Case Western - St Joes	HT	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7480	TCGA-HT-7480-01	3	Glioma	Oligodendroglioma	0.0788	G2	0.3363	0.02	25	ODG	Primary	Matched	7	No	Yes	Case Western - St Joes	HT	0.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7481	TCGA-HT-7481-01	2	Glioma	Oligodendroglioma	0.0517	G2	0.328	0	29	ODG	Primary	Matched	7	No	Yes	Case Western - St Joes	HT	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7482	TCGA-HT-7482-01	4	Glioma	Oligoastrocytoma	0.1117	G2		0	14	OAST	Primary	Matched	6	No	Yes	Case Western - St Joes	HT	0.466666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7483	TCGA-HT-7483-01	1	Glioma	Oligoastrocytoma	0.0426	G2	0.2932	0	17	OAST	Primary	Matched	28	No	Yes	Case Western - St Joes	HT	0.6	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7485	TCGA-HT-7485-01	0	Glioma	Astrocytoma	0.0134	G2	0.3123	0	13	DIFG	Primary	Matched	15	No	Yes	Case Western - St Joes	HT	0.433333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7601	TCGA-HT-7601-01	1	Glioma	Astrocytoma	0.0453	G3	0.3289	0.02	23	DIFG	Primary	Matched	13	No	Yes	Case Western - St Joes	HT	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7602	TCGA-HT-7602-01	0	Glioma	Oligodendroglioma	0.0007	G2	0.3357	0	11	ODG	Primary	Matched	1	No	Yes	Case Western - St Joes	HT	0.366666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7603	TCGA-HT-7603-01	0	Glioma	Oligodendroglioma	0.0381	G2	0.3088	0.11	28	ODG	Primary	Matched	25	No	Yes	Case Western - St Joes	HT	0.933333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7604	TCGA-HT-7604-01	1	Glioma	Astrocytoma	0.0815	G2	0.3542	0.02	41	DIFG	Primary	Matched	39	No	Yes	Case Western - St Joes	HT	1.366666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7605	TCGA-HT-7605-01	2	Glioma	Oligodendroglioma	0.0517	G2	0.3393	0	27	ODG	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7606	TCGA-HT-7606-01	2	Glioma	Astrocytoma	0.2045	G2	0.2975	0.19	24	DIFG	Primary	Matched	46	No	Yes	Case Western - St Joes	HT	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7607	TCGA-HT-7607-01	3	Glioma	Astrocytoma	0.0844	G2	0.3408	0	29	DIFG	Primary	Matched	8	No	Yes	Case Western - St Joes	HT	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7608	TCGA-HT-7608-01	2	Glioma	Oligoastrocytoma	0.0516	G2	0.3413	0	18	OAST	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7609	TCGA-HT-7609-01	0	Glioma	Oligoastrocytoma	0.0189	G3	0.3513	0.05	25	OAST	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7610	TCGA-HT-7610-01	0	Glioma	Oligoastrocytoma	0.0403	G2	0.3365	0.07	15	OAST	Primary	Matched	14	No	Yes	Case Western - St Joes	HT	0.5	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7611	TCGA-HT-7611-01	1	Glioma	Oligoastrocytoma	0.0487	G2	0.3385	0.01	28	OAST	Primary	Matched	36	No	Yes	Case Western - St Joes	HT	0.933333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7616	TCGA-HT-7616-01	4	Glioma	Oligodendroglioma	0.1016	G3	0.3365	0.02	41	ODG	Primary	Matched	12	No	Yes	Case Western - St Joes	HT	1.4	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7620	TCGA-HT-7620-01	2	Glioma	Oligodendroglioma	0.0544	G3	0.3037	0	18	ODG	Primary	Matched	10	No	Yes	Case Western - St Joes	HT	0.6	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7676	TCGA-HT-7676-01	0	Glioma	Oligodendroglioma	0.0255	G2	0.3427	0.01	13	ODG	Primary	Matched	10	No	Yes	Case Western - St Joes	HT	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7677	TCGA-HT-7677-01	2	Glioma	Oligodendroglioma	0.0691	G3	0.3353	0	36	ODG	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	1.233333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7680	TCGA-HT-7680-01	0	Glioma	Astrocytoma	0.0000	G2	0.3507	0	2	DIFG	Primary	Matched	0	No	Yes	Case Western - St Joes	HT	0.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7681	TCGA-HT-7681-01	2	Glioma	Oligoastrocytoma	0.0612	G2	0.3192	0.18	12	OAST	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	0.4	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7684	TCGA-HT-7684-01	2	Glioma	Oligoastrocytoma	0.0461	G3	0.3053	0	35	OAST	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	1.2	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7686	TCGA-HT-7686-01	3	Glioma	Astrocytoma	0.0978	G3	0.3197	0.08	19	DIFG	Primary	Matched	74	No	Yes	Case Western - St Joes	HT	0.633333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7687	TCGA-HT-7687-01	2	Glioma	Oligodendroglioma	0.0517	G3	0.3401	0.09	39	ODG	Primary	Matched	8	No	Yes	Case Western - St Joes	HT	1.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7688	TCGA-HT-7688-01	8	Glioma	Oligodendroglioma	0.2196	G3	0.3311	0.07	82	ODG	Primary	Matched	26	No	Yes	Case Western - St Joes	HT	2.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7689	TCGA-HT-7689-01	2	Glioma	Oligodendroglioma	0.1254	G2	0.3139	0.07	49	ODG	Primary	Matched	36	No	Yes	Case Western - St Joes	HT	1.633333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7690	TCGA-HT-7690-01	2	Glioma	Oligoastrocytoma	0.1136	G3	0.3378	0.04	21	OAST	Primary	Matched	39	No	Yes	Case Western - St Joes	HT	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7691	TCGA-HT-7691-01	0	Glioma	Astrocytoma	0.0008	G2	0.3188	0.08	5	DIFG	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7692	TCGA-HT-7692-01	4	Glioma	Oligoastrocytoma	0.0787	G2	0.3302	0	21	OAST	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7693	TCGA-HT-7693-01	4	Glioma	Oligodendroglioma	0.0953	G2	0.3422	0.05	34	ODG	Primary	Matched	16	No	Yes	Case Western - St Joes	HT	1.133333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7694	TCGA-HT-7694-01	2	Glioma	Oligodendroglioma	0.0517	G3	0.3431	0.06	32	ODG	Primary	Matched	6	No	Yes	Case Western - St Joes	HT	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7695	TCGA-HT-7695-01	2	Glioma	Oligodendroglioma	0.0510	G2	0.353	0.02	16	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7854	TCGA-HT-7854-01	0	Glioma	Astrocytoma	0.0004	G2	0.3046	0.1	24	DIFG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7855	TCGA-HT-7855-01	1	Glioma	Astrocytoma	0.0802	G3	0.333	0.05	37	DIFG	Primary	Matched	32	No	Yes	Case Western - St Joes	HT	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7856	TCGA-HT-7856-01	4	Glioma	Oligodendroglioma	0.0549	G3	0.3203	0.12	10	ODG	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	0.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7857	TCGA-HT-7857-01	5	Glioma	Astrocytoma	0.0468	G3	0.3135	0.06	15	DIFG	Primary	Matched	35			Case Western - St Joes	HT	0.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7858	TCGA-HT-7858-01	1	Glioma	Astrocytoma	0.0163	G2	0.3188	0.01	17	DIFG	Primary	Matched	20	No	Yes	Case Western - St Joes	HT	0.566666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7860	TCGA-HT-7860-01	9	Glioma	Astrocytoma	0.1713	G3	0.3097	0	63	DIFG	Primary	Matched	17	No	Yes	Case Western - St Joes	HT	2.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7873	TCGA-HT-7873-01	2	Glioma	Oligoastrocytoma	0.1210	G2	0.3182	0	25	OAST	Primary	Matched	61	No	Yes	Case Western - St Joes	HT	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7874	TCGA-HT-7874-01	2	Glioma	Oligodendroglioma	0.0516	G3	0.3173	0.25	23	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.766666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7875	TCGA-HT-7875-01	2	Glioma	Oligodendroglioma	0.0567	G2	0.3477	0.05	34	ODG	Primary	Matched	6	No	Yes	Case Western - St Joes	HT	1.133333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7877	TCGA-HT-7877-01	2	Glioma	Oligodendroglioma	0.0510	G2	0.3151	0	12	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	0.4	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7879	TCGA-HT-7879-01	1	Glioma	Oligoastrocytoma	0.0825	G3	0.3098	0	16	OAST	Primary	Matched	20	No	Yes	Case Western - St Joes	HT	0.533333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7880	TCGA-HT-7880-01	0	Glioma	Oligoastrocytoma	0.0000	G2	0.3401	0.01	8	OAST	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.266666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7881	TCGA-HT-7881-01	2	Glioma	Oligodendroglioma	0.0626	G2	0.323	0	10	ODG	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7882	TCGA-HT-7882-01	8	Glioma	Oligodendroglioma	0.0003	G3	0.3004	0	43	ODG	Primary	Matched	32	No	Yes	Case Western - St Joes	HT	1.466666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7884	TCGA-HT-7884-01	2	Glioma	Astrocytoma	0.0776	G2	0.3233	0	35	DIFG	Primary	Matched	11	No	Yes	Case Western - St Joes	HT	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-7902	TCGA-HT-7902-01	6	Glioma	Oligoastrocytoma	0.0345	G2	0.3317	0.01	28	OAST	Primary	Matched	9	No	Yes	Case Western - St Joes	HT	0.933333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8010	TCGA-HT-8010-01	2	Glioma	Oligodendroglioma	0.0612	G2	0.3236	0	11	ODG	Primary	Matched	14	No	Yes	Case Western - St Joes	HT	0.366666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8011	TCGA-HT-8011-01	6	Glioma	Astrocytoma	0.1820	G3	0.3254	0.06	36	DIFG	Primary	Matched	19	No	Yes	Case Western - St Joes	HT	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8012	TCGA-HT-8012-01	3	Glioma	Oligodendroglioma	0.0788	G2	0.3326	0.07	21	ODG	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8013	TCGA-HT-8013-01	4	Glioma	Oligoastrocytoma	0.1252	G2	0.3117	0.01	28	OAST	Primary	Matched	8	No	Yes	Case Western - St Joes	HT	0.933333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8015	TCGA-HT-8015-01	0	Glioma	Astrocytoma	0.0002	G2	0.3105	0	3	DIFG	Primary	Matched	0	No	Yes	Case Western - St Joes	HT	0.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8018	TCGA-HT-8018-01	3	Glioma	Oligoastrocytoma	0.0132	G2	0.3227	0	22	OAST	Primary	Matched	7	No	Yes	Case Western - St Joes	HT	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8019	TCGA-HT-8019-01		Glioma	Oligodendroglioma	0.0000	G3	0.3202	0	0	ODG	Primary	Matched	0	No	Yes	Case Western - St Joes	HT	0	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8104	TCGA-HT-8104-01	7	Glioma	Astrocytoma	0.1899	G3	0.3196	0.04	55	DIFG	Primary	Matched	73	No	Yes	Case Western - St Joes	HT	1.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8105	TCGA-HT-8105-01	2	Glioma	Oligodendroglioma	0.0510	G3	0.3369	0	47	ODG	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	1.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8106	TCGA-HT-8106-01	7	Glioma	Astrocytoma	0.0001	G3	0.3186	0	28	DIFG	Primary	Matched	23	No	Yes	Case Western - St Joes	HT	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8107	TCGA-HT-8107-01	0	Glioma	Oligodendroglioma	0.0001	G2	0.3127	0	1	ODG	Primary	Matched	0	No	Yes	Case Western - St Joes	HT	0.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8108	TCGA-HT-8108-01	0	Glioma	Oligodendroglioma	0.0789	G2	0.3235	0	16	ODG	Primary	Matched	32	No	Yes	Case Western - St Joes	HT	0.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8109	TCGA-HT-8109-01	2	Glioma	Oligodendroglioma	0.0562	G3	0.3149	0.01	33	ODG	Primary	Matched	4	No	Yes	Case Western - St Joes	HT	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8110	TCGA-HT-8110-01	5	Glioma	Astrocytoma	0.1396	G3	0.317	0.21	30	DIFG	Primary	Matched	22	No	Yes	Case Western - St Joes	HT	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8111	TCGA-HT-8111-01	4	Glioma	Oligoastrocytoma	0.0355	G3	0.322	0	15	OAST	Primary	Matched	33	No	Yes	Case Western - St Joes	HT	0.5	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8113	TCGA-HT-8113-01	1	Glioma	Oligodendroglioma	0.0002	G2	0.3363	0	18	ODG	Primary	Matched	7	No	Yes	Case Western - St Joes	HT	0.6	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8114	TCGA-HT-8114-01	0	Glioma	Oligoastrocytoma	0.0541	G3	0.3168	0	17	OAST	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	0.566666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8558	TCGA-HT-8558-01		Glioma	Oligodendroglioma		G2	0.3126	0.01	2	ODG	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.066666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8563	TCGA-HT-8563-01	2	Glioma	Astrocytoma	0.1739	G3	0.3059	0	22	DIFG	Primary	Matched	37	No	Yes	Case Western - St Joes	HT	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-8564	TCGA-HT-8564-01	25	Glioma	Astrocytoma	0.3543	G3	0.4513	4.01	459	DIFG	Primary	Matched	12	No	Yes	Case Western - St Joes	HT	15.3	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A4DS	TCGA-HT-A4DS-01	14	Glioma	Astrocytoma	0.4539	G3	0.3359	0	32	DIFG	Primary	Matched	22	No	Yes	Case Western - St Joes	HT	1.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A4DV	TCGA-HT-A4DV-01		Glioma	Oligodendroglioma	0.0510	G3	0.3128	0	13	ODG	Primary	Matched	2	No	Yes	Case Western - St Joes	HT	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A5R5	TCGA-HT-A5R5-01	3	Glioma	Oligodendroglioma	0.0426	G2	0.3252	0.01	29	ODG	Primary	Matched	6	No	Yes	Case Western - St Joes	HT	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A5R7	TCGA-HT-A5R7-01	1	Glioma	Astrocytoma	0.0411	G3	0.3312	0.05	29	DIFG	Primary	Matched	64	No	Yes	Case Western - St Joes	HT	1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A5R9	TCGA-HT-A5R9-01	6	Glioma	Oligodendroglioma	0.1705	G3	0.3315	0	39	ODG	Primary	Matched	8	No	Yes	Case Western - St Joes	HT	1.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A5RA	TCGA-HT-A5RA-01	7	Glioma	Astrocytoma	0.1760	G3	0.3277	0.19	40	DIFG	Primary	Matched	95	No	Yes	Case Western - St Joes	HT	1.366666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A5RB	TCGA-HT-A5RB-01	0	Glioma	Astrocytoma	0.0299	G2	0.3218	0	20	DIFG	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	0.666666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A5RC	TCGA-HT-A5RC-01	7	Glioma	Astrocytoma	0.1530	G3	0.3144	0.03	48	DIFG	Primary	Matched	75	No	Yes	Case Western - St Joes	HT	1.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A614	TCGA-HT-A614-01	2	Glioma	Oligoastrocytoma	0.0956	G2	0.3017	0.02	36	OAST	Primary	Matched	168	No	Yes	Case Western - St Joes	HT	1.2	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A615	TCGA-HT-A615-01	2	Glioma	Oligodendroglioma	0.0877	G2	0.2926	0.01	29	ODG	Primary	Matched	5	No	Yes	Case Western - St Joes	HT	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A616	TCGA-HT-A616-01	3	Glioma	Astrocytoma	0.0963	G2	0.2961	0.06	22	DIFG	Primary	Matched	11	No	Yes	Case Western - St Joes	HT	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A617	TCGA-HT-A617-01	11	Glioma	Oligodendroglioma	0.2716	G2	0.3049	0	19	ODG	Primary	Matched	52	No	Yes	Case Western - St Joes	HT	0.633333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A618	TCGA-HT-A618-01	6	Glioma	Astrocytoma	0.1657	G3	0.311	0.05	21	DIFG	Primary	Matched	46	No	Yes	Case Western - St Joes	HT	0.7	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A61A	TCGA-HT-A61A-01		Glioma	Oligodendroglioma		G2	0.307	0	7	ODG	Primary	Matched		No	Yes	Case Western - St Joes	HT	0.233333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A61B	TCGA-HT-A61B-01	8	Glioma	Astrocytoma	0.2562	G3	0.3194	0.07	41	DIFG	Primary	Matched	130	No	Yes	Case Western - St Joes	HT	1.333333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A61C	TCGA-HT-A61C-01	5	Glioma	Oligodendroglioma	0.1737	G3	0.2984	0.08	38	ODG	Primary	Matched	19	No	Yes	Case Western - St Joes	HT	1.266666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A74H	TCGA-HT-A74H-01	7	Glioma	Astrocytoma	0.1823	G3	0.3187	0	45	DIFG	Primary	Matched	56	No	Yes	Case Western - St Joes	HT	1.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A74J	TCGA-HT-A74J-01	4	Glioma	Oligoastrocytoma	0.1136	G2	0.3272	0	26	OAST	Primary	Matched	50	No	Yes	Case Western - St Joes	HT	0.866666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A74K	TCGA-HT-A74K-01	5	Glioma	Oligodendroglioma	0.1750	G3	0.3281	0	29	ODG	Primary	Matched	8	No	Yes	Case Western - St Joes	HT	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A74L	TCGA-HT-A74L-01	5	Glioma	Oligoastrocytoma	0.1133	G2	0.3207	0	12	OAST	Primary	Matched	9	No	Yes	Case Western - St Joes	HT	0.433333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HT-A74O	TCGA-HT-A74O-01	1	Glioma	Astrocytoma	0.1018	G3	0.3228	0.03	19	DIFG	Primary	Matched	22	No	Yes	Case Western - St Joes	HT	0.633333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7486	TCGA-HW-7486-01	2	Glioma	Oligodendroglioma	0.0510	G2	0.2981	0	10	ODG	Primary	Matched	2			MSKCC	HW	0.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7487	TCGA-HW-7487-01	4	Glioma	Oligodendroglioma	0.0512	G2	0.2926	0	14	ODG	Primary	Matched	6			MSKCC	HW	0.466666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7489	TCGA-HW-7489-01	0	Glioma	Oligoastrocytoma	0.0552	G2	0.2992	0	20	OAST	Primary	Matched	44			MSKCC	HW	0.666666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7490	TCGA-HW-7490-01	2	Glioma	Astrocytoma	0.0459	G2	0.3003	0	103	DIFG	Primary	Matched	12			MSKCC	HW	3.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7491	TCGA-HW-7491-01	7	Glioma	Oligodendroglioma	0.1763	G2	0.3073	0.17	16	ODG	Primary	Matched	8			MSKCC	HW	0.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7493	TCGA-HW-7493-01	0	Glioma	Astrocytoma	0.0154	G2	0.3079	0	0	DIFG	Primary	Matched	5			MSKCC	HW	0	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-7495	TCGA-HW-7495-01	2	Glioma	Oligodendroglioma	0.0784	G2	0.2961	0	17	ODG	Primary	Matched	3			MSKCC	HW	0.6	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-8319	TCGA-HW-8319-01	3	Glioma	Astrocytoma	0.0891	G3	0.3108	0.01	26	DIFG	Primary	Matched	14	Yes	No	MSKCC	HW	0.866666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-8320	TCGA-HW-8320-01	3	Glioma	Astrocytoma	0.0124	G3	0.3379	0.07	26	DIFG	Primary	Matched	23	Yes	No	MSKCC	HW	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-8321	TCGA-HW-8321-01	0	Glioma	Astrocytoma	0.0676	G3	0.3223	0.01	32	DIFG	Primary	Matched	31	Yes	No	MSKCC	HW	1.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-8322	TCGA-HW-8322-01	2	Glioma	Oligodendroglioma	0.0953	G2	0.3312	0.01	24	ODG	Primary	Matched	6	Yes	No	MSKCC	HW	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-A5KJ	TCGA-HW-A5KJ-01	2	Glioma	Oligodendroglioma	0.0931	G3	0.3105	0.04	43	ODG	Primary	Matched	8	Yes	No	MSKCC	HW	1.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-A5KK	TCGA-HW-A5KK-01	7	Glioma	Astrocytoma	0.1369	G3	0.3076	0	37	DIFG	Primary	Matched	108	Yes	No	MSKCC	HW	1.266666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-A5KL	TCGA-HW-A5KL-01	0	Glioma	Astrocytoma	0.0004	G2	0.3049	0.01	21	DIFG	Primary	Matched	15	Yes	No	MSKCC	HW	0.7	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-HW-A5KM	TCGA-HW-A5KM-01	2	Glioma	Astrocytoma	0.0508	G2	0.2977	0	18	DIFG	Primary	Matched	28	Yes	No	MSKCC	HW	0.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-IK-7675	TCGA-IK-7675-01	2	Glioma	Oligodendroglioma	0.1692	G2	0.3523	0.18	38	ODG	Primary	Matched	63	Yes	No	Christiana Healthcare	IK	1.3	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-IK-8125	TCGA-IK-8125-01	2	Glioma	Oligoastrocytoma	0.0562	G3	0.3048	0	49	OAST	Primary	Matched	5	Yes	No	Christiana Healthcare	IK	1.6	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-KT-A74X	TCGA-KT-A74X-01	3	Glioma	Oligoastrocytoma	0.1161	G3	0.3322	0.02	7	OAST	Primary	Matched	5	Yes	No	Hartford	KT	0.266666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-KT-A7W1	TCGA-KT-A7W1-01	6	Glioma	Astrocytoma	0.1307	G3	0.3216	0	39	DIFG	Primary	Matched	34	Yes	No	Hartford	KT	1.3	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5ET	TCGA-P5-A5ET-01	2	Glioma	Oligodendroglioma	0.0519	G2	0.3079	0	23	ODG	Primary	Matched	5	Yes	No	Cureline	P5	0.766666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5EU	TCGA-P5-A5EU-01	5	Glioma	Astrocytoma	0.3675	G3	0.3157	0.18	24	DIFG	Primary	Matched	92	Yes	No	Cureline	P5	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5EV	TCGA-P5-A5EV-01	4	Glioma	Astrocytoma	0.1226	G2	0.3075	0.04	84	DIFG	Primary	Matched	29	Yes	No	Cureline	P5	2.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5EW	TCGA-P5-A5EW-01	0	Glioma	Astrocytoma	0.0305	G2	0.3161	0.06	17	DIFG	Primary	Matched	13	Yes	No	Cureline	P5	0.566666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5EX	TCGA-P5-A5EX-01	4	Glioma	Oligodendroglioma	0.1091	G3	0.3291	0	20	ODG	Primary	Matched	11	Yes	No	Cureline	P5	0.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5EY	TCGA-P5-A5EY-01	0	Glioma	Astrocytoma	0.0001	G2	0.295	0	1	DIFG	Primary	Matched	1	Yes	No	Cureline	P5	0.033333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5EZ	TCGA-P5-A5EZ-01	2	Glioma	Astrocytoma	0.1192	G3	0.3087	0	36	DIFG	Primary	Matched	118	Yes	No	Cureline	P5	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5F0	TCGA-P5-A5F0-01	4	Glioma	Oligodendroglioma	0.1066	G2	0.3298	0.01	30	ODG	Primary	Matched	2	Yes	No	Cureline	P5	1.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5F1	TCGA-P5-A5F1-01	2	Glioma	Astrocytoma	0.0775	G2	0.3352	0	17	DIFG	Primary	Matched	15	Yes	No	Cureline	P5	0.566666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5F2	TCGA-P5-A5F2-01	1	Glioma	Astrocytoma	0.0894	G2	0.3259	0.02	28	DIFG	Primary	Matched	21	Yes	No	Cureline	P5	0.9	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5F4	TCGA-P5-A5F4-01	5	Glioma	Oligodendroglioma	0.1874	G3	0.3366	0.01	29	ODG	Primary	Matched	41	Yes	No	Cureline	P5	1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A5F6	TCGA-P5-A5F6-01	18	Glioma	Oligodendroglioma	0.9477	G2	0.3526	0.48	1	ODG	Primary	Matched	1	Yes	No	Cureline	P5	0.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A72U	TCGA-P5-A72U-01	7	Glioma	Oligodendroglioma	0.1520	G3	0.3156	0	48	ODG	Primary	Matched	51	Yes	No	Cureline	P5	1.6	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A72W	TCGA-P5-A72W-01	4	Glioma	Astrocytoma	0.2337	G3	0.322	0.02	36	DIFG	Primary	Matched	50	Yes	No	Cureline	P5	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A72X	TCGA-P5-A72X-01	1	Glioma	Astrocytoma	0.0156	G3	0.3191	0	12	DIFG	Primary	Matched	4	Yes	No	Cureline	P5	0.4	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A72Z	TCGA-P5-A72Z-01	6	Glioma	Oligodendroglioma	0.1259	G3	0.3185	0	27	ODG	Primary	Matched	7	Yes	No	Cureline	P5	0.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A730	TCGA-P5-A730-01	2	Glioma	Oligoastrocytoma	0.0517	G3	0.3176	0	21	OAST	Primary	Matched	2	Yes	No	Cureline	P5	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A731	TCGA-P5-A731-01	0	Glioma	Oligoastrocytoma	0.0484	G2	0.3289	0.01	22	OAST	Primary	Matched	13	Yes	No	Cureline	P5	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A733	TCGA-P5-A733-01	2	Glioma	Astrocytoma	0.0961	G2	0.325	0	38	DIFG	Primary	Matched	28	Yes	No	Cureline	P5	1.266666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A735	TCGA-P5-A735-01	0	Glioma	Astrocytoma	0.0038	G2	0.3327	0	23	DIFG	Primary	Matched	27	Yes	No	Cureline	P5	0.8	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A736	TCGA-P5-A736-01	0	Glioma	Astrocytoma	0.0250	G3	0.331	0	26	DIFG	Primary	Matched	25	Yes	No	Cureline	P5	0.866666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A737	TCGA-P5-A737-01	3	Glioma	Oligoastrocytoma	0.0950	G2	0.3204	0	22	OAST	Primary	Matched	3	Yes	No	Cureline	P5	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A77W	TCGA-P5-A77W-01	8	Glioma	Oligoastrocytoma	0.2019	G3	0.3201	0	29	OAST	Primary	Matched	10	Yes	No	Cureline	P5	0.966666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A77X	TCGA-P5-A77X-01	4	Glioma	Oligoastrocytoma	0.0930	G2	0.3367	0	29	OAST	Primary	Matched	9	Yes	No	Cureline	P5	0.933333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A780	TCGA-P5-A780-01	10	Glioma	Astrocytoma	0.1754	G3	0.3274	0.05	44	DIFG	Primary	Matched	93	Yes	No	Cureline	P5	1.466666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-P5-A781	TCGA-P5-A781-01	2	Glioma	Astrocytoma	0.0636	G3	0.3122	0	13	DIFG	Primary	Matched	8	Yes	No	Cureline	P5	0.466666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A65R	TCGA-QH-A65R-01	4	Glioma	Oligodendroglioma	0.0776	G3	0.3077	0.03	34	ODG	Primary	Matched	4	No	Yes	Fondazione-Besta	QH	1.133333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A65S	TCGA-QH-A65S-01	5	Glioma	Oligoastrocytoma	0.1104	G2	0.2997	0	18	OAST	Primary	Matched	29	No	Yes	Fondazione-Besta	QH	0.6	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A65V	TCGA-QH-A65V-01	2	Glioma	Oligodendroglioma	0.0512	G2	0.3081	0.06	20	ODG	Primary	Matched	4	Yes	No	Fondazione-Besta	QH	0.666666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A65X	TCGA-QH-A65X-01	4	Glioma	Oligoastrocytoma	0.0972	G3	0.3232	0.04	23	OAST	Primary	Matched	5	Yes	No	Fondazione-Besta	QH	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A65Z	TCGA-QH-A65Z-01	3	Glioma	Oligodendroglioma	0.0848	G2	0.3006	0.03	27	ODG	Primary	Matched	4	Yes	No	Fondazione-Besta	QH	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CS	TCGA-QH-A6CS-01	11	Glioma	Astrocytoma	0.2521	G3	0.3038	0	18	DIFG	Primary	Matched	24	Yes	No	Fondazione-Besta	QH	0.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CU	TCGA-QH-A6CU-01	2	Glioma	Oligodendroglioma	0.0785	G3	0.3199	0	13	ODG	Primary	Matched	4	Yes	No	Fondazione-Besta	QH	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CV	TCGA-QH-A6CV-01	33	Glioma	Oligoastrocytoma	0.2877	G3	0.3116	0.07	49	OAST	Primary	Matched	66	Yes	No	Fondazione-Besta	QH	1.633333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CW	TCGA-QH-A6CW-01	0	Glioma	Oligoastrocytoma	0.0274	G3	0.326	0	44	OAST	Primary	Matched	28	Yes	No	Fondazione-Besta	QH	1.466666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CX	TCGA-QH-A6CX-01	4	Glioma	Astrocytoma	0.1354	G2	0.3271	0.02	32	DIFG	Primary	Matched	29	Yes	No	Fondazione-Besta	QH	1.033333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CY	TCGA-QH-A6CY-01	3	Glioma	Oligoastrocytoma	0.0849	G3	0.3068	0	15	OAST	Primary	Matched	2	Yes	No	Fondazione-Besta	QH	0.5	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6CZ	TCGA-QH-A6CZ-01	4	Glioma	Oligoastrocytoma	0.0925	G2	0.3324	0	33	OAST	Primary	Matched	2	Yes	No	Fondazione-Besta	QH	1.1	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6X3	TCGA-QH-A6X3-01	0	Glioma	Oligoastrocytoma	0.0356	G2	0.3128	0	23	OAST	Primary	Matched	5	Yes	No	Fondazione-Besta	QH	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6X4	TCGA-QH-A6X4-01	3	Glioma	Oligoastrocytoma	0.1255	G3	0.3233	0	23	OAST	Primary	Matched	6	Yes	No	Fondazione-Besta	QH	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6X5	TCGA-QH-A6X5-01	2	Glioma	Oligoastrocytoma	0.0511	G2	0.3222	0	24	OAST	Primary	Matched	4	Yes	No	Fondazione-Besta	QH	0.8	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6X8	TCGA-QH-A6X8-01	4	Glioma	Oligodendroglioma	0.1120	G3	0.3311	0.06	24	ODG	Primary	Matched	3	Yes	No	Fondazione-Besta	QH	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6X9	TCGA-QH-A6X9-01	1	Glioma	Oligodendroglioma	0.0887	G2	0.3346	0.04	45	ODG	Primary	Matched	48	Yes	No	Fondazione-Besta	QH	1.5	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6XA	TCGA-QH-A6XA-01	2	Glioma	Oligoastrocytoma	0.0280	G2	0.3085	0.02	9	OAST	Primary	Matched	11	Yes	No	Fondazione-Besta	QH	0.3	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A6XC	TCGA-QH-A6XC-01	8	Glioma	Astrocytoma	0.1450	G3	0.3276	0	42	DIFG	Primary	Matched	29	Yes	No	Fondazione-Besta	QH	1.4	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A86X	TCGA-QH-A86X-01	2	Glioma	Oligodendroglioma	0.0516	G2	0.3124	0	18	ODG	Primary	Matched	2	Yes	No	Fondazione-Besta	QH	0.6	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-QH-A870	TCGA-QH-A870-01	0	Glioma	Oligoastrocytoma	0.0846	G3	0.3252	0	21	OAST	Primary	Matched	14	Yes	No	Fondazione-Besta	QH	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-R8-A6MK	TCGA-R8-A6MK-01	2	Glioma	Oligodendroglioma	0.0641	G2	0.3192	0	26	ODG	Primary	Matched	8	No	Yes	MD Anderson	R8	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-R8-A6ML	TCGA-R8-A6ML-01	2	Glioma	Oligodendroglioma	0.0517	G3	0.3103	0	18	ODG	Primary	Matched	9	No	Yes	MD Anderson	R8	0.6	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-R8-A6MO	TCGA-R8-A6MO-01	2	Glioma	Oligodendroglioma	0.0517	G2	0.3072	0	27	ODG	Primary	Matched	5	No	Yes	MD Anderson	R8	0.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-R8-A6YH	TCGA-R8-A6YH-01	1	Glioma	Low-Grade Glioma (NOS)	0.0711		0.3313	0.11	8	LGGNOS	Primary	Matched	21			MD Anderson	R8	0.266666667		Low-Grade Glioma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A83X	TCGA-RY-A83X-01	3	Glioma	Oligodendroglioma	0.0946	G2	0.3255	0	14	ODG	Primary	Matched	6	Yes	No	University of California San Francisco	RY	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A83Y	TCGA-RY-A83Y-01	2	Glioma	Oligodendroglioma	0.0511	G2	0.3147	0.04	31	ODG	Primary	Matched	4	Yes	No	University of California San Francisco	RY	1.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A83Z	TCGA-RY-A83Z-01	4	Glioma	Astrocytoma	0.2026	G3	0.3219	0.03	46	DIFG	Primary	Matched	65	Yes	No	University of California San Francisco	RY	1.533333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A840	TCGA-RY-A840-01	4	Glioma	Oligodendroglioma	0.1169	G3	0.3244	0.19	11	ODG	Primary	Matched	4	Yes	No	University of California San Francisco	RY	0.4	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A843	TCGA-RY-A843-01	0	Glioma	Astrocytoma	0.0000	G3	0.3173	0	21	DIFG	Primary	Matched	1	Yes	No	University of California San Francisco	RY	0.7	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A845	TCGA-RY-A845-01	2	Glioma	Oligoastrocytoma	0.0545	G2	0.3215	0	24	OAST	Primary	Matched	2	Yes	No	University of California San Francisco	RY	0.8	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-RY-A847	TCGA-RY-A847-01	2	Glioma	Oligodendroglioma	0.0725	G2	0.3174	0.05	16	ODG	Primary	Matched	5	Yes	No	University of California San Francisco	RY	0.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TS	TCGA-S9-A6TS-01	1	Glioma	Astrocytoma	0.1341	G3	0.3057	0.07	66	DIFG	Primary	Matched	30	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	2.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TU	TCGA-S9-A6TU-01	1	Glioma	Astrocytoma	0.0077	G2	0.3292	0.03	16	DIFG	Primary	Matched	18	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.533333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TV	TCGA-S9-A6TV-01	0	Glioma	Oligoastrocytoma	0.1077	G3	0.3293	0.06	32	OAST	Primary	Matched	37	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.066666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TW	TCGA-S9-A6TW-01	10	Glioma	Oligodendroglioma	0.2282	G3	0.3338	0	31	ODG	Primary	Matched	5	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.033333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TX	TCGA-S9-A6TX-01	4	Glioma	Oligodendroglioma	0.0876	G3	0.3238	0	35	ODG	Primary	Matched	9	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.166666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TY	TCGA-S9-A6TY-01	8	Glioma	Oligodendroglioma	0.2015	G2	0.3165	0.03	16	ODG	Primary	Matched	4	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.566666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6TZ	TCGA-S9-A6TZ-01	1	Glioma	Astrocytoma	0.0647	G2	0.3258	0	26	DIFG	Primary	Matched	6	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.866666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U0	TCGA-S9-A6U0-01	4	Glioma	Astrocytoma	0.1121	G3	0.3121	0	36	DIFG	Primary	Matched	47	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U1	TCGA-S9-A6U1-01	2	Glioma	Astrocytoma	0.0000	G3	0.2989	0.03	16	DIFG	Primary	Matched	1	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.5	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U2	TCGA-S9-A6U2-01	3	Glioma	Oligodendroglioma	0.0780	G2	0.3006	0.04	24	ODG	Primary	Matched	3	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U5	TCGA-S9-A6U5-01	2	Glioma	Astrocytoma	0.0516	G2	0.3013	0.07	19	DIFG	Primary	Matched	2	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.633333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U6	TCGA-S9-A6U6-01	1	Glioma	Astrocytoma	0.0376	G3	0.2982	0.07	35	DIFG	Primary	Matched	59	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U8	TCGA-S9-A6U8-01	0	Glioma	Astrocytoma	0.0000	G2	0.2927	0.04	18	DIFG	Primary	Matched	0	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6U9	TCGA-S9-A6U9-01	0	Glioma	Astrocytoma	0.0214	G3	0.3187	0.02	19	DIFG	Primary	Matched	7	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.633333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6UA	TCGA-S9-A6UA-01	5	Glioma	Astrocytoma	0.0899	G3	0.2953	0.05	36	DIFG	Primary	Matched	32	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6UB	TCGA-S9-A6UB-01	3	Glioma	Oligodendroglioma	0.0787	G2	0.3065	0.05	22	ODG	Primary	Matched	5	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.7	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WD	TCGA-S9-A6WD-01	6	Glioma	Oligodendroglioma	0.1516	G3		0.08	22	ODG	Primary	Matched	9	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.733333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WE	TCGA-S9-A6WE-01	2	Glioma	Oligodendroglioma	0.0518	G2	0.308	0.04	10	ODG	Primary	Matched	2	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WG	TCGA-S9-A6WG-01	0	Glioma	Astrocytoma	0.0309	G3	0.3054	0	22	DIFG	Primary	Matched	28	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WH	TCGA-S9-A6WH-01	10	Glioma	Oligoastrocytoma	0.2007	G2	0.2988	0.05	74	OAST	Primary	Matched	9	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	2.4	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WI	TCGA-S9-A6WI-01	2	Glioma	Oligoastrocytoma	0.0000	G2	0.3054	0.09	22	OAST	Primary	Matched	4	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.733333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WL	TCGA-S9-A6WL-01	7	Glioma	Astrocytoma	0.1544	G3	0.3037	0.23	57	DIFG	Primary	Matched	4	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.9	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WM	TCGA-S9-A6WM-01	9	Glioma	Astrocytoma	0.3662	G3	0.3107	0.26	56	DIFG	Primary	Matched	47	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WN	TCGA-S9-A6WN-01	4	Glioma	Astrocytoma	0.0844	G3	0.306	0.03	32	DIFG	Primary	Matched	9	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.066666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WO	TCGA-S9-A6WO-01	3	Glioma	Astrocytoma	0.0813	G2	0.3207	0	29	DIFG	Primary	Matched	12	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WP	TCGA-S9-A6WP-01	3	Glioma	Oligoastrocytoma	0.1175	G3	0.3241	0	34	OAST	Primary	Matched	22	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.133333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A6WQ	TCGA-S9-A6WQ-01	1	Glioma	Oligoastrocytoma	0.0536	G2	0.316	0	36	OAST	Primary	Matched	21	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.2	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7IQ	TCGA-S9-A7IQ-01	4	Glioma	Oligoastrocytoma	0.1155	G2	0.3264	0	17	OAST	Primary	Matched	4	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.566666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7IS	TCGA-S9-A7IS-01	2	Glioma	Astrocytoma	0.1450	G3	0.3268	0.09	47	DIFG	Primary	Matched	89	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.566666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7IX	TCGA-S9-A7IX-01	10	Glioma	Astrocytoma	0.2201	G3	0.3186	0	27	DIFG	Primary	Matched	37	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.9	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7IY	TCGA-S9-A7IY-01	2	Glioma	Oligoastrocytoma	0.0511	G3	0.3209	0	25	OAST	Primary	Matched	2	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7IZ	TCGA-S9-A7IZ-01	2	Glioma	Astrocytoma	0.1824	G3	0.3315	0.06	28	DIFG	Primary	Matched	58	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.933333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7J0	TCGA-S9-A7J0-01	7	Glioma	Oligodendroglioma	0.2732	G3	0.3264	0.07	36	ODG	Primary	Matched	95	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.2	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7J1	TCGA-S9-A7J1-01	2	Glioma	Oligodendroglioma	0.0598	G2	0.3272	0	24	ODG	Primary	Matched	3	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7J2	TCGA-S9-A7J2-01	2	Glioma	Oligodendroglioma	0.0511	G3	0.3226	0	10	ODG	Primary	Matched	6	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7J3	TCGA-S9-A7J3-01	2	Glioma	Oligodendroglioma	0.0849	G3	0.3214	0.01	25	ODG	Primary	Matched	2	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7QW	TCGA-S9-A7QW-01	2	Glioma	Astrocytoma	0.1436	G3	0.3171	0	29	DIFG	Primary	Matched	27	Yes	No	Dept of Neurosurgery at University of Heidelberg	S9	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7QX	TCGA-S9-A7QX-01	1	Glioma	Astrocytoma	0.1135	G3	0.3129	0.03	24	DIFG	Primary	Matched	31	Yes	No	Dept of Neurosurgery at University of Heidelberg	S9	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7QY	TCGA-S9-A7QY-01	5	Glioma	Oligoastrocytoma	0.1459	G2	0.3143	0	35	OAST	Primary	Matched	4	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.2	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7QZ	TCGA-S9-A7QZ-01	3	Glioma	Oligodendroglioma	0.0780	G2	0.3165	0.06	58	ODG	Primary	Matched	5	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7R1	TCGA-S9-A7R1-01	6	Glioma	Oligodendroglioma	0.1615	G2	0.3215	0.07	20	ODG	Primary	Matched	7	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.666666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7R2	TCGA-S9-A7R2-01	5	Glioma	Astrocytoma	0.1436	G3	0.3214	0.04	35	DIFG	Primary	Matched	60	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.233333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7R3	TCGA-S9-A7R3-01	0	Glioma	Astrocytoma	0.0624	G2	0.3032	0.07	26	DIFG	Primary	Matched	88	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.866666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7R4	TCGA-S9-A7R4-01	0	Glioma	Astrocytoma	0.0024	G3	0.3098	0.05	23	DIFG	Primary	Matched	13	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.766666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7R7	TCGA-S9-A7R7-01	3	Glioma	Astrocytoma	0.0912	G2	0.3103	0	22	DIFG	Primary	Matched	30	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A7R8	TCGA-S9-A7R8-01	1	Glioma	Astrocytoma	0.0966	G3	0.3175	0.1	30	DIFG	Primary	Matched	18	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A89V	TCGA-S9-A89V-01	9	Glioma	Astrocytoma	0.0846	G3	0.3258	0.04	41	DIFG	Primary	Matched	46	No	Yes	Dept of Neurosurgery at University of Heidelberg	S9	1.366666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-S9-A89Z	TCGA-S9-A89Z-01	7	Glioma	Astrocytoma	0.1871	G3	0.3042	0.01	59	DIFG	Primary	Matched	69	Yes	No	Dept of Neurosurgery at University of Heidelberg	S9	1.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A7C3	TCGA-TM-A7C3-01	6	Glioma	Astrocytoma	0.2577	G3	0.3229	0.01	56	DIFG	Primary	Matched	75	No	Yes	The University of New South Wales	TM	1.866666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A7C4	TCGA-TM-A7C4-01	1	Glioma	Astrocytoma	0.0926	G2	0.3311	0.02	36	DIFG	Primary	Matched	28	No	Yes	The University of New South Wales	TM	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A7C5	TCGA-TM-A7C5-01	5	Glioma	Oligoastrocytoma	0.1429	G2	0.3282	0.01	25	OAST	Primary	Matched	7	No	Yes	The University of New South Wales	TM	0.833333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A7CA	TCGA-TM-A7CA-01	1	Glioma	Astrocytoma	0.0570	G2	0.3096	0.01	35	DIFG	Primary	Matched	7	No	Yes	The University of New South Wales	TM	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A7CF	TCGA-TM-A7CF-01	2	Glioma	Astrocytoma	0.0674	G2	0.3249	0	35	DIFG	Primary	Matched	267	No	Yes	The University of New South Wales	TM	1.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84B	TCGA-TM-A84B-01	6	Glioma	Astrocytoma	0.2040	G3	0.3428	0	30	DIFG	Primary	Matched	124	No	Yes	The University of New South Wales	TM	1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84C	TCGA-TM-A84C-01	0	Glioma	Astrocytoma	0.0000	G2	0.3227	0	18	DIFG	Primary	Matched	0	No	Yes	The University of New South Wales	TM	0.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84F	TCGA-TM-A84F-01	1	Glioma	Astrocytoma	0.0487	G3	0.3261	0	18	DIFG	Primary	Matched	10	No	Yes	The University of New South Wales	TM	0.6	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84G	TCGA-TM-A84G-01	2	Glioma	Oligodendroglioma	0.0646	G3	0.3214	0.11	29	ODG	Primary	Matched	21	No	Yes	The University of New South Wales	TM	0.966666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84H	TCGA-TM-A84H-01	4	Glioma	Oligoastrocytoma	0.2096	G3	0.3296	0.04	44	OAST	Primary	Matched	34	No	Yes	The University of New South Wales	TM	1.466666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84I	TCGA-TM-A84I-01	11	Glioma	Astrocytoma	0.3297	G3	0.3189	0.03	35	DIFG	Primary	Matched	360	No	Yes	The University of New South Wales	TM	1.2	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84J	TCGA-TM-A84J-01	7	Glioma	Oligodendroglioma	0.1531	G3	0.3326	0.08	36	ODG	Primary	Matched	98	No	Yes	The University of New South Wales	TM	1.2	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84L	TCGA-TM-A84L-01	0	Glioma	Oligoastrocytoma	0.0397	G2	0.3247	0	20	OAST	Primary	Matched	16	No	Yes	The University of New South Wales	TM	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84M	TCGA-TM-A84M-01	2	Glioma	Oligodendroglioma	0.1157	G3	0.3177	0	26	ODG	Primary	Matched	5	No	Yes	The University of New South Wales	TM	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84O	TCGA-TM-A84O-01	2	Glioma	Oligodendroglioma	0.0510	G3	0.3239	0	25	ODG	Primary	Matched	2	No	Yes	The University of New South Wales	TM	0.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84Q	TCGA-TM-A84Q-01	2	Glioma	Astrocytoma	0.1423	G2	0.325	0.03	29	DIFG	Primary	Matched	21	No	Yes	The University of New South Wales	TM	1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84R	TCGA-TM-A84R-01	2	Glioma	Oligodendroglioma	0.0853	G2	0.3172	0	10	ODG	Primary	Matched	2	No	Yes	The University of New South Wales	TM	0.333333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84S	TCGA-TM-A84S-01	3	Glioma	Oligodendroglioma	0.0839	G3	0.3258	0	13	ODG	Primary	Matched	2	No	Yes	The University of New South Wales	TM	0.433333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TM-A84T	TCGA-TM-A84T-01	0	Glioma	Oligoastrocytoma	0.0335	G2	0.3181	0.02	23	OAST	Primary	Matched	10	No	Yes	The University of New South Wales	TM	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RF	TCGA-TQ-A7RF-01	1	Glioma	Oligodendroglioma	0.1007	G3	0.3059	0.31	23	ODG	Primary	Matched	22	No	Yes	University of Sao Paulo	TQ	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RG	TCGA-TQ-A7RG-01	2	Glioma	Oligoastrocytoma	0.0516	G2	0.3074	0.04	23	OAST	Primary	Matched	4	No	Yes	University of Sao Paulo	TQ	0.766666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RH	TCGA-TQ-A7RH-01	6	Glioma	Oligoastrocytoma	0.2419	G2	0.3208	0.16	37	OAST	Primary	Matched	59	No	Yes	University of Sao Paulo	TQ	1.233333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RI	TCGA-TQ-A7RI-01	5	Glioma	Oligodendroglioma	0.1318	G2	0.324	0.09	24	ODG	Primary	Matched	4	No	Yes	University of Sao Paulo	TQ	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RJ	TCGA-TQ-A7RJ-01	0	Glioma	Oligoastrocytoma	0.0111	G2	0.2963	0.01	40	OAST	Primary	Matched	13	No	Yes	University of Sao Paulo	TQ	1.333333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RK	TCGA-TQ-A7RK-01	1	Glioma	Oligoastrocytoma	0.0775	G2	0.3029	0.14	21	OAST	Primary	Matched	35	No	Yes	University of Sao Paulo	TQ	0.7	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RM	TCGA-TQ-A7RM-01	9	Glioma	Oligoastrocytoma	0.3542	G3	0.3073	0.69	59	OAST	Primary	Matched	114	No	Yes	University of Sao Paulo	TQ	1.933333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RN	TCGA-TQ-A7RN-01	2	Glioma	Oligodendroglioma	0.0525	G2	0.307	0.09	26	ODG	Primary	Matched	5	No	Yes	University of Sao Paulo	TQ	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RO	TCGA-TQ-A7RO-01	4	Glioma	Oligoastrocytoma	0.0786	G2	0.3066	0.08	16	OAST	Primary	Matched	5	No	Yes	University of Sao Paulo	TQ	0.566666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RP	TCGA-TQ-A7RP-01	8	Glioma	Oligoastrocytoma	0.0000	G2	0.3122	0.01	39	OAST	Primary	Matched	4	No	Yes	University of Sao Paulo	TQ	1.3	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RQ	TCGA-TQ-A7RQ-01	4	Glioma	Oligodendroglioma	0.1022	G2	0.3177	0.06	25	ODG	Primary	Matched	4	No	Yes	University of Sao Paulo	TQ	0.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RR	TCGA-TQ-A7RR-01	6	Glioma	Oligoastrocytoma	0.1654	G2	0.3198	0	26	OAST	Primary	Matched	23	No	Yes	University of Sao Paulo	TQ	0.866666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RS	TCGA-TQ-A7RS-01	2	Glioma	Oligodendroglioma	0.0531	G2	0.2989	0.17	16	ODG	Primary	Matched	8	No	Yes	University of Sao Paulo	TQ	0.533333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RU	TCGA-TQ-A7RU-01	2	Glioma	Oligodendroglioma	0.1183	G2	0.3148	0.07	25	ODG	Primary	Matched	5	No	Yes	University of Sao Paulo	TQ	0.866666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RV	TCGA-TQ-A7RV-01	1	Glioma	Astrocytoma	0.0525	G2	0.3217	0.01	25	DIFG	Primary	Matched	58	No	Yes	University of Sao Paulo	TQ	0.833333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A7RW	TCGA-TQ-A7RW-01	4	Glioma	Oligodendroglioma	0.1522	G2	0.307	0.06	40	ODG	Primary	Matched	49	No	Yes	University of Sao Paulo	TQ	1.366666667	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-TQ-A8XE	TCGA-TQ-A8XE-01	2	Glioma	Oligodendroglioma	0.0962	G2	0.3362	0	36	ODG	Primary	Matched	48	No	No	University of Sao Paulo	TQ	1.2	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8C8	TCGA-VM-A8C8-01	10	Glioma	Oligodendroglioma	0.3057	G2	0.3238	0.02	34	ODG	Primary	Matched	62	No	Yes	Huntsman Cancer Institute	VM	1.133333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8C9	TCGA-VM-A8C9-01	2	Glioma	Astrocytoma	0.0627	G2	0.3188	0	5	DIFG	Primary	Matched	3	No	Yes	Huntsman Cancer Institute	VM	0.166666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8CA	TCGA-VM-A8CA-01	19	Glioma	Oligodendroglioma	0.0987	G2	0.3185	0	25	ODG	Primary	Matched	4	No	Yes	Huntsman Cancer Institute	VM	0.833333333	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8CB	TCGA-VM-A8CB-01	4	Glioma	Oligodendroglioma	0.1011	G3	0.3204	0.07	24	ODG	Primary	Matched	12	No	Yes	Huntsman Cancer Institute	VM	0.8	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8CD	TCGA-VM-A8CD-01	8	Glioma	Astrocytoma	0.2173	G3	0.3279	0	22	DIFG	Primary	Matched	54	No	Yes	Huntsman Cancer Institute	VM	0.733333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8CE	TCGA-VM-A8CE-01	2	Glioma	Oligodendroglioma	0.0516	G2	0.315	0	14	ODG	Primary	Matched	2	No	Yes	Huntsman Cancer Institute	VM	0.5	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8CF	TCGA-VM-A8CF-01	10	Glioma	Astrocytoma	0.3323	G3	0.3315	0.04	33	DIFG	Primary	Matched	90	No	Yes	Huntsman Cancer Institute	VM	1.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-VM-A8CH	TCGA-VM-A8CH-01	1	Glioma	Astrocytoma	0.0171	G2	0.3204	0	8	DIFG	Primary	Matched	2	No	Yes	Huntsman Cancer Institute	VM	0.266666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-VV-A829	TCGA-VV-A829-01	5	Glioma	Oligoastrocytoma	0.1230	G3	0.3226	0.04	28	OAST	Primary	Matched	33	No	Yes	John Wayne Cancer Center	VV	0.966666667	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-VV-A86M	TCGA-VV-A86M-01	0	Glioma	Astrocytoma	0.1191	G3	0.3199	0	13	DIFG	Primary	Matched	21	No	Yes	John Wayne Cancer Center	VV	0.433333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-VW-A7QS	TCGA-VW-A7QS-01	2	Glioma	Oligodendroglioma	0.0862	G3	0.3031	0.23	33	ODG	Primary	Matched	14	No	Yes	Northwestern University	VW	1.1	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-VW-A8FI	TCGA-VW-A8FI-01	4	Glioma	Astrocytoma	0.1075	G3	0.3289	0	48	DIFG	Primary	Matched	48	Yes	No	Northwestern University	VW	1.666666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-W9-A837	TCGA-W9-A837-01	2	Glioma	Oligodendroglioma	0.0511	G2	0.3258	0.01	27	ODG	Primary	Matched	3	No	Yes	University of Kansas	W9	0.9	CNS	Oligodendroglioma
+lgg_tcga_pan_can_atlas_2018	TCGA-WH-A86K	TCGA-WH-A86K-01	1	Glioma	Astrocytoma	0.1614	G2	0.3211	0.01	36	DIFG	Primary	Matched	56	No	Yes	Greenville Health System	WH	1.266666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A858	TCGA-WY-A858-01	2	Glioma	Astrocytoma	0.0658	G3	0.3216	0.01	33	DIFG	Primary	Matched	15	No	Yes	Johns Hopkins	WY	1.1	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A859	TCGA-WY-A859-01	2	Glioma	Astrocytoma	0.1998	G2	0.3152	0.02	29	DIFG	Primary	Matched	102	No	Yes	Johns Hopkins	WY	0.966666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A85A	TCGA-WY-A85A-01	1	Glioma	Astrocytoma	0.0639	G2	0.3252	0.02	14	DIFG	Primary	Matched	26	No	Yes	Johns Hopkins	WY	0.466666667	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A85B	TCGA-WY-A85B-01	0	Glioma	Astrocytoma	0.0919	G2	0.3309	0.03	13	DIFG	Primary	Matched	26	No	Yes	Johns Hopkins	WY	0.433333333	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A85C	TCGA-WY-A85C-01	0	Glioma	Astrocytoma	0.0527	G2	0.3184	0.04	27	DIFG	Primary	Matched	19	No	Yes	Johns Hopkins	WY	0.9	CNS	Astrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A85D	TCGA-WY-A85D-01	0	Glioma	Oligoastrocytoma	0.0674	G2	0.3142	0	31	OAST	Primary	Matched	18	No	Yes	Johns Hopkins	WY	1.033333333	CNS	Oligoastrocytoma
+lgg_tcga_pan_can_atlas_2018	TCGA-WY-A85E	TCGA-WY-A85E-01	5	Glioma	Oligoastrocytoma	0.1742	G2	0.3171	0	58	OAST	Primary	Matched	218	No	Yes	Johns Hopkins	WY	1.933333333	CNS	Oligoastrocytoma

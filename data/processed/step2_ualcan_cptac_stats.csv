@@ -1,0 +1,51 @@
+axis,gene,cohort,modality,rank,isoform,site,normal_n,tumor_n,normal_median_z,tumor_median_z,delta_median_z,direction,p_value_raw,p_value_float,status
+Synaptic,NLGN3,GBM,Total-Protein,1,,Total,10,99,0.283,0.0,-0.283,Down,4.025178E-02,0.04025178,OK
+Synaptic,NLGN3,GBM,Phosphoprotein,1,NP_001308205.1,S608,10,99,0.353,0.006,-0.347,Down,1.799839E-03,0.001799839,OK (1 total sites in UALCAN)
+Synaptic,DLG4,GBM,Total-Protein,1,,Total,10,99,4.05,-0.043,-4.093,Down,4.50037814552543E-61,4.50037814552543e-61,OK
+Synaptic,DLG4,GBM,Phosphoprotein,1,NP_001122299.1,Y237,10,99,2.645,0.048,-2.597,Down,3.48358819789555E-34,3.48358819789555e-34,OK (4 total sites in UALCAN)
+Synaptic,DLG4,GBM,Phosphoprotein,2,NP_001122299.1,S292,10,99,2.399,0.015,-2.384,Down,8.46374755450398E-23,8.46374755450398e-23,OK (4 total sites in UALCAN)
+Synaptic,DLG4,GBM,Phosphoprotein,3,NP_001122299.1,S415,10,99,1.951,0.0,-1.951,Down,3.44011614993483E-05,3.44011614993483e-05,OK (4 total sites in UALCAN)
+Synaptic,GRIA2,GBM,Total-Protein,1,,Total,10,99,3.36,-0.019,-3.379,Down,1.17245167293225E-43,1.17245167293225e-43,OK
+Synaptic,GRIA2,GBM,Phosphoprotein,,,Not Available,,,,,,NA,,,Not Available in UALCAN CPTAC-GBM
+Synaptic,HOMER1,GBM,Total-Protein,1,,Total,10,99,3.523,-0.033,-3.556,Down,6.44086891393895E-46,6.44086891393895e-46,OK
+Synaptic,HOMER1,GBM,Phosphoprotein,,,Not Available,,,,,,NA,,,Not Available in UALCAN CPTAC-GBM
+Synaptic,SYN1,GBM,Total-Protein,1,,Total,10,99,2.919,-0.064,-2.983,Down,3.07292460808852E-40,3.07292460808852e-40,OK
+Synaptic,SYN1,GBM,Phosphoprotein,1,NP_008881.2 / NP_598006.1,S275,10,99,2.634,0.0,-2.634,Down,4.8219512918786E-33,4.8219512918786e-33,OK (14 unique sites; 28 isoform entries)
+Synaptic,SYN1,GBM,Phosphoprotein,2,NP_008881.2 / NP_598006.1,T241,10,99,1.775,-0.006,-1.781,Down,2.31918527599803E-23,2.31918527599803e-23,OK (14 unique sites; 28 isoform entries)
+Synaptic,SYN1,GBM,Phosphoprotein,3,NP_008881.2 / NP_598006.1,S350,10,99,2.056,0.005,-2.051,Down,1.97132349328011E-18,1.97132349328011e-18,OK (14 unique sites; 28 isoform entries)
+Synaptic,GJA1,GBM,Total-Protein,1,,Total,10,99,1.032,-0.004,-1.036,Down,4.86639301752247E-07,4.86639301752247e-07,OK
+Synaptic,GJA1,GBM,Phosphoprotein,1,NP_000156.1,S255,10,99,-0.822,-0.009,0.813,Up,8.88153550986458E-06,8.88153550986458e-06,OK (12 total sites in UALCAN)
+Synaptic,GJA1,GBM,Phosphoprotein,2,NP_000156.1,S279S282,10,99,-0.873,-0.004,0.869,Up,1.744570E-03,0.00174457,OK (12 total sites in UALCAN)
+Synaptic,GJA1,GBM,Phosphoprotein,3,NP_000156.1,S279,10,99,-0.863,-0.017,0.846,Up,3.325551E-03,0.003325551,OK (12 total sites in UALCAN)
+Glymphatic-BBB,AQP4,GBM,Total-Protein,1,,Total,10,99,1.302,0.003,-1.299,Down,5.9447611579552E-17,5.9447611579552e-17,OK
+Glymphatic-BBB,AQP4,GBM,Phosphoprotein,,,Not Available,,,,,,NA,,,Not Available in UALCAN CPTAC-GBM
+Glymphatic-BBB,SNTA1,GBM,Total-Protein,1,,Total,10,99,1.65,0.0,-1.65,Down,2.06365621648947E-21,2.06365621648947e-21,OK
+Glymphatic-BBB,SNTA1,GBM,Phosphoprotein,1,NP_003089.1,S193,10,99,-0.444,-0.045,0.399,NS,5.310178E-02,0.05310178,OK (4 total sites in UALCAN)
+Glymphatic-BBB,SNTA1,GBM,Phosphoprotein,2,NP_003089.1,S200S201,10,99,-0.653,0.036,0.689,NS,5.438814E-02,0.05438814,OK (4 total sites in UALCAN)
+Glymphatic-BBB,SNTA1,GBM,Phosphoprotein,3,NP_003089.1,S189S193,10,99,0.103,0.0,-0.103,NS,5.148261E-01,0.5148261,OK (4 total sites in UALCAN)
+Glymphatic-BBB,DAG1,GBM,Total-Protein,1,,Total,10,99,-0.081,-0.015,0.066,NS,5.682780E-01,0.568278,OK
+Glymphatic-BBB,DAG1,GBM,Phosphoprotein,1,NP_001159400.2,T790,10,99,0.001,0.0,-0.001,NS,3.304720E-01,0.330472,OK (1 total sites in UALCAN)
+Glymphatic-BBB,DMD,GBM,Total-Protein,1,,Total,10,99,0.295,0.006,-0.289,NS,2.152833E-01,0.2152833,OK
+Glymphatic-BBB,DMD,GBM,Phosphoprotein,1,NP_000100.2,S3492,10,99,-0.067,0.008,0.075,NS,6.363686E-01,0.6363686,OK (1 total sites in UALCAN)
+Glymphatic-BBB,CLDN5,GBM,Total-Protein,,,Total,,,,,,NA,,,Not Available in UALCAN CPTAC-GBM
+Glymphatic-BBB,CLDN5,GBM,Phosphoprotein,1,NP_001124333.1,T292,10,99,-0.297,0.056,0.353,NS,9.965163E-02,0.09965163,OK (1 total sites in UALCAN)
+Glymphatic-BBB,TJP1,GBM,Total-Protein,1,,Total,10,99,-0.731,0.005,0.736,Up,2.93494161055178E-05,2.93494161055178e-05,OK
+Glymphatic-BBB,TJP1,GBM,Phosphoprotein,1,XP_011520274.2,S1204,10,99,-1.288,0.033,1.321,Up,1.20925471632925E-05,1.20925471632925e-05,OK (19 total sites in UALCAN)
+Glymphatic-BBB,TJP1,GBM,Phosphoprotein,2,XP_011520274.2,S268S271S272,10,99,-1.305,0.0,1.305,Up,1.049359E-04,0.0001049359,OK (19 total sites in UALCAN)
+Glymphatic-BBB,TJP1,GBM,Phosphoprotein,3,XP_011520274.2,S1005,10,99,-1.139,0.015,1.154,Up,1.971828E-04,0.0001971828,OK (19 total sites in UALCAN)
+Mechanobiology,PIEZO1,GBM,Total-Protein,1,,Total,10,99,-0.655,0.0,0.655,Up,7.242759E-04,0.0007242759,OK
+Mechanobiology,PIEZO1,GBM,Phosphoprotein,1,NP_001136336.2,S1391,10,99,0.582,-0.014,-0.596,Down,1.137148E-02,0.01137148,OK (3 total sites in UALCAN)
+Mechanobiology,PIEZO1,GBM,Phosphoprotein,2,NP_001136336.2,S1646,10,99,-0.398,-0.028,0.37,Up,1.618732E-02,0.01618732,OK (3 total sites in UALCAN)
+Mechanobiology,PIEZO1,GBM,Phosphoprotein,3,NP_001136336.2,S1621,10,99,-0.923,0.0,0.923,NS,6.479488E-02,0.06479488,OK (3 total sites in UALCAN)
+Mechanobiology,PIEZO2,GBM,Total-Protein,,,Total,,,,,,Not Detected,,,Not Detected in CPTAC-GBM
+Mechanobiology,PIEZO2,GBM,Phosphoprotein,,,Not Detected,,,,,,Not Detected,,,Not Detected in CPTAC-GBM
+Mechanobiology,TRPV4,GBM,Total-Protein,,,Total,,,,,,Not Detected,,,Not Detected in CPTAC-GBM
+Mechanobiology,TRPV4,GBM,Phosphoprotein,,,Not Detected,,,,,,Not Detected,,,Not Detected in CPTAC-GBM
+Mechanobiology,YAP1,GBM,Total-Protein,1,,Total,10,99,-1.27,0.021,1.291,Up,1.68772683918965E-06,1.68772683918965e-06,OK
+Mechanobiology,YAP1,GBM,Phosphoprotein,1,NP_001269026.1,S61,10,99,-1.144,0.056,1.2,Up,2.824306E-04,0.0002824306,OK (3 total sites in UALCAN)
+Mechanobiology,YAP1,GBM,Phosphoprotein,2,NP_001269026.1,S251,10,99,0.578,-0.024,-0.602,Down,2.565311E-03,0.002565311,OK (3 total sites in UALCAN)
+Mechanobiology,YAP1,GBM,Phosphoprotein,3,NP_001269026.1,S329,10,99,-0.233,-0.029,0.204,NS,7.500653E-02,0.07500653,OK (3 total sites in UALCAN)
+Mechanobiology,WWTR1,GBM,Total-Protein,1,,Total,10,99,-1.635,0.004,1.639,Up,5.53993270654099E-27,5.53993270654099e-27,OK
+Mechanobiology,WWTR1,GBM,Phosphoprotein,1,NP_001161750.1,S58,10,99,-2.105,0.068,2.173,Up,6.021367E-04,0.0006021367,OK (1 total sites in UALCAN)
+Mechanobiology,ITGB1,GBM,Total-Protein,1,,Total,10,99,-0.968,0.0,0.968,Up,2.79026022563393E-12,2.79026022563393e-12,OK
+Mechanobiology,ITGB1,GBM,Phosphoprotein,1,NP_002202.2,T777,10,99,-0.781,-0.037,0.744,Up,1.923465E-02,0.01923465,OK (1 total sites in UALCAN)

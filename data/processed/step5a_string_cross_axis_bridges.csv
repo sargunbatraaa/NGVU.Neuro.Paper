@@ -1,0 +1,7 @@
+string_version,gene_a,axis_a,gene_b,axis_b,is_cross_axis_bridge,bridge_pair,combined_score,escore_experimental,dscore_database,tscore_textmining,ascore_coexpression,nscore,fscore,pscore
+v12.5,GJA1,Axis1_Synaptic,TJP1,Axis2_Glymphatic_BBB,True,Axis1_Synaptic <-> Axis2_Glymphatic_BBB,0.999,0.974,0.9,0.684,0.162,0.0,0.0,0.0
+v12.5,TJP1,Axis2_Glymphatic_BBB,WWTR1,Axis3_Mechanobiology,True,Axis2_Glymphatic_BBB <-> Axis3_Mechanobiology,0.94,0.23,0.9,0.184,0.158,0.0,0.0,0.0
+v12.5,DLG4,Axis1_Synaptic,TJP1,Axis2_Glymphatic_BBB,True,Axis1_Synaptic <-> Axis2_Glymphatic_BBB,0.724,0.0,0.0,0.724,0.0,0.0,0.0,0.0
+v12.5,GJA1,Axis1_Synaptic,ITGB1,Axis3_Mechanobiology,True,Axis1_Synaptic <-> Axis3_Mechanobiology,0.705,0.071,0.5,0.396,0.075,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,GJA1,Axis1_Synaptic,True,Axis2_Glymphatic_BBB <-> Axis1_Synaptic,0.894,0.0,0.0,0.887,0.105,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,TRPV4,Axis3_Mechanobiology,True,Axis2_Glymphatic_BBB <-> Axis3_Mechanobiology,0.991,0.182,0.0,0.989,0.0,0.0,0.0,0.0

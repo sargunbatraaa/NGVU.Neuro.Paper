@@ -1,0 +1,35 @@
+displayName	description	datatype	patientAttribute	priority	clinicalAttributeId	studyId
+Age	Age in years	NUMBER	True	1	AGE	gbm_cptac_2021
+BMI	Body mass index	NUMBER	True	1	BMI	gbm_cptac_2021
+Cancer Type	Cancer type	STRING	False	1	CANCER_TYPE	gbm_cptac_2021
+Cancer Type Detailed	Cancer type detailed	STRING	False	1	CANCER_TYPE_DETAILED	gbm_cptac_2021
+Cause Of Death	Cause of death	STRING	True	1	CAUSE_OF_DEATH	gbm_cptac_2021
+Country Of Origin	Country of origin	STRING	True	1	COUNTRY_OF_ORIGIN	gbm_cptac_2021
+Ethnicity	Ethnicity	STRING	True	1	ETHNICITY	gbm_cptac_2021
+Ethnicity Self Identify	Ethnicity, as self identified 	STRING	True	1	ETHNICITY_SELF_IDENTIFY	gbm_cptac_2021
+Excluded In Downstream Analysis	Was the patient excluded from downstream analysis	STRING	True	1	EXCLUDED_IN_DOWNSTREAM_ANALYSIS	gbm_cptac_2021
+Expert Path Review	Expert pathological review	STRING	True	1	EXPERT_PATH_REVIEW	gbm_cptac_2021
+Expert Path Review Details	Details of expert pathological review	STRING	True	1	EXPERT_PATH_REVIEW_DETAILS	gbm_cptac_2021
+Expert Path Review Num Segments	Number of segments in expert pathological review	NUMBER	True	1	EXPERT_PATH_REVIEW_NUM_SEGMENTS	gbm_cptac_2021
+Follow Up Period	Follow-up period	STRING	True	1	FOLLOW_UP_PERIOD	gbm_cptac_2021
+Fraction Genome Altered	Fraction Genome Altered	NUMBER	False	20	FRACTION_GENOME_ALTERED	gbm_cptac_2021
+Height	Height in centimeters	NUMBER	True	1	HEIGHT	gbm_cptac_2021
+Lost To Follow Up	Was the patient lost to follow-up	STRING	True	1	LOST_TO_FOLLOW_UP	gbm_cptac_2021
+Mutation Count	Mutation Count	NUMBER	False	30	MUTATION_COUNT	gbm_cptac_2021
+Oncotree Code	Oncotree Code	STRING	False	1	ONCOTREE_CODE	gbm_cptac_2021
+Path Diag To Death Days	Time from diagnostic to death in days	NUMBER	True	1	PATH_DIAG_TO_DEATH_DAYS	gbm_cptac_2021
+Path Diag To Last Contact Days	Time from diagnostic to last contact in days	NUMBER	True	1	PATH_DIAG_TO_LAST_CONTACT_DAYS	gbm_cptac_2021
+Path Diag To Tumor Reoccur Days	Time from diagnostic to tumor reoccurrence	NUMBER	True	1	PATH_DIAG_TO_TUMOR_REOCCUR_DAYS	gbm_cptac_2021
+Race	Race	STRING	True	1	RACE	gbm_cptac_2021
+Number of Samples Per Patient	Number of Samples Per Patient	STRING	True	1	SAMPLE_COUNT	gbm_cptac_2021
+Secondhand Smoke Exposure	Secondhand smoke exposure, in categories 	STRING	True	1	SECONDHAND_SMOKE_EXPOSURE	gbm_cptac_2021
+Sex	Sex	STRING	True	1	SEX	gbm_cptac_2021
+Smoking History	Smoking history, in categories 	STRING	True	5	SMOKING_HISTORY	gbm_cptac_2021
+Somatic Status	Do samples have a matched normal sequenced	STRING	False	1	SOMATIC_STATUS	gbm_cptac_2021
+TMB (nonsynonymous)	TMB (nonsynonymous)	NUMBER	False	1	TMB_NONSYNONYMOUS	gbm_cptac_2021
+Tumor laterality	Tumor laterality	STRING	False	1	TUMOR_LATERALITY	gbm_cptac_2021
+Tumor Reoccur After Treatment	Did the tumor reoccur after treatment	STRING	True	1	TUMOR_REOCCUR_AFTER_TREATMENT	gbm_cptac_2021
+Tumor Site Curated	Tumor site, curated 	STRING	False	1	TUMOR_SITE_CURATED	gbm_cptac_2021
+Tumor Site Curation Notes	Tumor site, curation notes 	STRING	False	1	TUMOR_SITE_CURATION_NOTES	gbm_cptac_2021
+Vital Status	Vital status	STRING	True	1	VITAL_STATUS	gbm_cptac_2021
+Weight	Weight in kilograms	NUMBER	True	1	WEIGHT	gbm_cptac_2021

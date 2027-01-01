@@ -1,0 +1,100 @@
+studyId	patientId	sampleId	CANCER_TYPE	CANCER_TYPE_DETAILED	FRACTION_GENOME_ALTERED	MUTATION_COUNT	ONCOTREE_CODE	SOMATIC_STATUS	TMB_NONSYNONYMOUS	TUMOR_LATERALITY	TUMOR_SITE_CURATED	TUMOR_SITE_CURATION_NOTES
+gbm_cptac_2021	C3L-00104	C3L-00104	Glioma	Glioblastoma Multiforme	0.1608	60	GBM	Matched	2.0	Left	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-00365	C3L-00365	Glioma	Glioblastoma Multiforme	0.2443	48	GBM	Matched	1.6	Left	Parietal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-00674	C3L-00674	Glioma	Glioblastoma Multiforme	0.1530	32	GBM	Matched	1.06666666667	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-00677	C3L-00677	Glioma	Glioblastoma Multiforme	0.2101	755	GBM	Matched	25.2666666667	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-01040	C3L-01040	Glioma	Glioblastoma Multiforme	0.1705	72	GBM	Matched	2.4	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-01043	C3L-01043	Glioma	Glioblastoma Multiforme	0.1033	31	GBM	Matched	1.06666666667	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01045	C3L-01045	Glioma	Glioblastoma Multiforme	0.1610	52	GBM	Matched	1.73333333333	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01046	C3L-01046	Glioma	Glioblastoma Multiforme	0.2193	29	GBM	Matched	0.966666666667	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01048	C3L-01048	Glioma	Glioblastoma Multiforme	0.2115	68	GBM	Matched	2.26666666667	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01049	C3L-01049	Glioma	Glioblastoma Multiforme	0.4624	37	GBM	Matched	1.23333333333	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-01061	C3L-01061	Glioma	Glioblastoma Multiforme	0.1723	43	GBM	Matched	1.43333333333	Right	Occipital Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-01142	C3L-01142	Glioma	Glioblastoma Multiforme	0.0008	35	GBM	Matched	1.16666666667	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-01146	C3L-01146	Glioma	Glioblastoma Multiforme	0.1743	65	GBM	Matched	2.16666666667	Right	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01149	C3L-01149	Glioma	Glioblastoma Multiforme	0.2414	45	GBM	Matched	1.5	Left	Parietal and Temporal Lobe	
+gbm_cptac_2021	C3L-01154	C3L-01154	Glioma	Glioblastoma Multiforme	0.1602	33	GBM	Matched	1.1	Right	Parietal, Occipital, Temporal Lobe	
+gbm_cptac_2021	C3L-01155	C3L-01155	Glioma	Glioblastoma Multiforme	0.2271	50	GBM	Matched	1.66666666667	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-01156	C3L-01156	Glioma	Glioblastoma Multiforme	0.1471	44	GBM	Matched	1.46666666667	Right	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01157	C3L-01157	Glioma	Glioblastoma Multiforme	0.2085	38	GBM	Matched	1.26666666667	Right	Temporal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-01327	C3L-01327	Glioma	Glioblastoma Multiforme	0.1203	65	GBM	Matched	2.2	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-01834	C3L-01834	Glioma	Glioblastoma Multiforme		15	GBM	Matched	0.5	Right	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-01887	C3L-01887	Glioma	Glioblastoma Multiforme	0.1534	42	GBM	Matched	1.43333333333	Left	Temporal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-02041	C3L-02041	Glioma	Glioblastoma Multiforme	0.2800	38	GBM	Matched	1.26666666667	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-02465	C3L-02465	Glioma	Glioblastoma Multiforme	0.3281	40	GBM	Matched	1.4	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-02504	C3L-02504	Glioma	Glioblastoma Multiforme	0.1606	52	GBM	Matched	1.73333333333	Left	Parietal Lobe	MRI review
+gbm_cptac_2021	C3L-02542	C3L-02542	Glioma	Glioblastoma Multiforme	0.1832	106	GBM	Matched	3.53333333333	Right	Temporal Lobe	
+gbm_cptac_2021	C3L-02642	C3L-02642	Glioma	Glioblastoma Multiforme	0.2625	48	GBM	Matched	1.6	Right	Frontal Lobe	
+gbm_cptac_2021	C3L-02704	C3L-02704	Glioma	Glioblastoma Multiforme	0.1951	27	GBM	Matched	0.966666666667	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-02705	C3L-02705	Glioma	Glioblastoma Multiforme	0.2637	37	GBM	Matched	1.23333333333	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-02707	C3L-02707	Glioma	Glioblastoma Multiforme	0.1461	39	GBM	Matched	1.33333333333	Left	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-02708	C3L-02708	Glioma	Glioblastoma Multiforme	0.2217	51	GBM	Matched	1.7	Right	Parietal Lobe	MRI review
+gbm_cptac_2021	C3L-02900	C3L-02900	Glioma	Glioblastoma Multiforme	0.1268	53	GBM	Matched	1.76666666667	Right	Occipital Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-02955	C3L-02955	Glioma	Glioblastoma Multiforme	0.0000	26	GBM	Matched	0.866666666667	Right	Temporal Lobe	
+gbm_cptac_2021	C3L-02970	C3L-02970	Glioma	Glioblastoma Multiforme	0.2706	69	GBM	Matched	2.3	Right	Temporal Lobe	
+gbm_cptac_2021	C3L-02984	C3L-02984	Glioma	Glioblastoma Multiforme	0.0889	11	GBM	Matched	0.366666666667	Left	Frontal Lobe	
+gbm_cptac_2021	C3L-03260	C3L-03260	Glioma	Glioblastoma Multiforme	0.2004	34	GBM	Matched	1.13333333333	Right	Parietal Lobe	MRI review
+gbm_cptac_2021	C3L-03266	C3L-03266	Glioma	Glioblastoma Multiforme	0.1848	54	GBM	Matched	1.8	Right	Parietal Lobe	MRI review
+gbm_cptac_2021	C3L-03387	C3L-03387	Glioma	Glioblastoma Multiforme	0.1090	59	GBM	Matched	1.96666666667	Right	Parietal Lobe	
+gbm_cptac_2021	C3L-03390	C3L-03390	Glioma	Glioblastoma Multiforme	0.1263	30	GBM	Matched	1.0	Right	Parietal and Occipital Lobe	
+gbm_cptac_2021	C3L-03392	C3L-03392	Glioma	Glioblastoma Multiforme	0.1515	19	GBM	Matched	0.633333333333	Right	Parietal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-03400	C3L-03400	Glioma	Glioblastoma Multiforme	0.1575	32	GBM	Matched	1.06666666667	Left	Temporal Lobe	
+gbm_cptac_2021	C3L-03405	C3L-03405	Glioma	Glioblastoma Multiforme	0.2210	41	GBM	Matched	1.36666666667	Left	Frontal and Temporal Lobe	
+gbm_cptac_2021	C3L-03407	C3L-03407	Glioma	Glioblastoma Multiforme	0.1212	42	GBM	Matched	1.4	Left	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3L-03681	C3L-03681	Glioma	Glioblastoma Multiforme	0.2346	33	GBM	Matched	1.1	Left	Temporal Lobe	
+gbm_cptac_2021	C3L-03727	C3L-03727	Glioma	Glioblastoma Multiforme	0.2634	64	GBM	Matched	2.13333333333	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-03728	C3L-03728	Glioma	Glioblastoma Multiforme	0.1416	44	GBM	Matched	1.46666666667	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-03744	C3L-03744	Glioma	Glioblastoma Multiforme	0.1741	33	GBM	Matched	1.1	Right	Temporal Lobe	MRI review
+gbm_cptac_2021	C3L-03748	C3L-03748	Glioma	Glioblastoma Multiforme	0.1944	58	GBM	Matched	1.96666666667	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3L-03968	C3L-03968	Glioma	Glioblastoma Multiforme	0.4415	69	GBM	Matched	2.3	Right	Frontal and Parietal Lobe	
+gbm_cptac_2021	C3L-04084	C3L-04084	Glioma	Glioblastoma Multiforme	0.2163	51	GBM	Matched	1.7	Left	Parietal Lobe	MRI review
+gbm_cptac_2021	C3N-00661	C3N-00661	Glioma	Glioblastoma Multiforme	0.1494	34	GBM	Matched	1.13333333333	Right	Temporal Lobe	MRI review
+gbm_cptac_2021	C3N-00662	C3N-00662	Glioma	Glioblastoma Multiforme	0.2479	41	GBM	Matched	1.36666666667	Right	Temporal Lobe	MRI review
+gbm_cptac_2021	C3N-00663	C3N-00663	Glioma	Glioblastoma Multiforme	0.1065	26	GBM	Matched	0.866666666667	Bilateral	Frontal Lobe	MRI review
+gbm_cptac_2021	C3N-00665	C3N-00665	Glioma	Glioblastoma Multiforme	0.1065	40	GBM	Matched	1.33333333333	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3N-01192	C3N-01192	Glioma	Glioblastoma Multiforme	0.2254	58	GBM	Matched	1.93333333333	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3N-01196	C3N-01196	Glioma	Glioblastoma Multiforme	0.2285	44	GBM	Matched	1.46666666667	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3N-01334	C3N-01334	Glioma	Glioblastoma Multiforme	0.1674	41	GBM	Matched	1.36666666667	Right	Parietal Lobe	MRI review
+gbm_cptac_2021	C3N-01364	C3N-01364	Glioma	Glioblastoma Multiforme	0.6614	23	GBM	Matched	0.766666666667	Left	Temporal Lobe	
+gbm_cptac_2021	C3N-01366	C3N-01366	Glioma	Glioblastoma Multiforme	0.1415	47	GBM	Matched	1.56666666667	Right	Frontal Lobe	
+gbm_cptac_2021	C3N-01367	C3N-01367	Glioma	Glioblastoma Multiforme	0.2657	35	GBM	Matched	1.16666666667	Left	Temporal Lobe	
+gbm_cptac_2021	C3N-01368	C3N-01368	Glioma	Glioblastoma Multiforme	0.2002	33	GBM	Matched	1.1	Right	Frontal Lobe	
+gbm_cptac_2021	C3N-01369	C3N-01369	Glioma	Glioblastoma Multiforme	0.0054	45	GBM	Matched	1.5	Left	Temporal Lobe	
+gbm_cptac_2021	C3N-01505	C3N-01505	Glioma	Glioblastoma Multiforme	0.1797	45	GBM	Matched	1.5	Right	Frontal Lobe	MRI review
+gbm_cptac_2021	C3N-01515	C3N-01515	Glioma	Glioblastoma Multiforme	0.1489	72	GBM	Matched	2.4	Right	Frontal Lobe	
+gbm_cptac_2021	C3N-01517	C3N-01517	Glioma	Glioblastoma Multiforme	0.1613	34	GBM	Matched	1.16666666667	Right	Frontal Lobe	
+gbm_cptac_2021	C3N-01518	C3N-01518	Glioma	Glioblastoma Multiforme	0.1887	46	GBM	Matched	1.53333333333	Right	Temporal Lobe	
+gbm_cptac_2021	C3N-01798	C3N-01798	Glioma	Glioblastoma Multiforme	0.2496	30	GBM	Matched	1.0	Left	Frontal Lobe	
+gbm_cptac_2021	C3N-01814	C3N-01814	Glioma	Glioblastoma Multiforme	0.1537	66	GBM	Matched	2.2	Left	Temporal, Parietal Lobe, and lateral  ventricle	
+gbm_cptac_2021	C3N-01815	C3N-01815	Glioma	Glioblastoma Multiforme	0.3170	30	GBM	Matched	1.0	Left	hemisphere	
+gbm_cptac_2021	C3N-01816	C3N-01816	Glioma	Glioblastoma Multiforme	0.9360	16	GBM	Matched	0.533333333333	Left	Temporal Lobe	
+gbm_cptac_2021	C3N-01818	C3N-01818	Glioma	Glioblastoma Multiforme	0.2575	52	GBM	Matched	1.76666666667	Left	Temporal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-01851	C3N-01851	Glioma	Glioblastoma Multiforme	0.0995	45	GBM	Matched	1.53333333333	Left	Thalamus	MRI review
+gbm_cptac_2021	C3N-01852	C3N-01852	Glioma	Glioblastoma Multiforme	0.0863	44	GBM	Matched	1.46666666667	Left	Frontal Lobe	MRI review
+gbm_cptac_2021	C3N-01856	C3N-01856	Glioma	Glioblastoma Multiforme	0.1743	45	GBM	Matched	1.5	Right	Occipital lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-01857	C3N-01857	Glioma	Glioblastoma Multiforme	0.1938	40	GBM	Matched	1.36666666667	Right	Temporal Lobe	
+gbm_cptac_2021	C3N-02181	C3N-02181	Glioma	Glioblastoma Multiforme	0.2280	52	GBM	Matched	1.73333333333	Left	Temporal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02183	C3N-02183	Glioma	Glioblastoma Multiforme	0.0888	39	GBM	Matched	1.3	Right	Temporal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02185	C3N-02185	Glioma	Glioblastoma Multiforme	0.2513	42	GBM	Matched	1.4	Right	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02186	C3N-02186	Glioma	Glioblastoma Multiforme	0.1726	46	GBM	Matched	1.53333333333	Right	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02188	C3N-02188	Glioma	Glioblastoma Multiforme	0.1156	28	GBM	Matched	0.966666666667	Right	Temporal Lobe	
+gbm_cptac_2021	C3N-02190	C3N-02190	Glioma	Glioblastoma Multiforme	0.1867	37	GBM	Matched	1.26666666667	Left	Occipital Lobe	
+gbm_cptac_2021	C3N-02255	C3N-02255	Glioma	Glioblastoma Multiforme	0.3826	38	GBM	Matched	1.26666666667	Bilateral	Parietal Lobe	MRI review
+gbm_cptac_2021	C3N-02256	C3N-02256	Glioma	Glioblastoma Multiforme	0.1903	51	GBM	Matched	1.7	Right	Temporal Lobe	MRI review
+gbm_cptac_2021	C3N-02769	C3N-02769	Glioma	Glioblastoma Multiforme	0.3225	34	GBM	Matched	1.13333333333	Left	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02770	C3N-02770	Glioma	Glioblastoma Multiforme	0.1157	30	GBM	Matched	1.0	Left	Frontal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02782	C3N-02782	Glioma	Glioblastoma Multiforme	0.1572	46	GBM	Matched	1.53333333333	Right	Parietal Lobe	Diagnostic pathology report
+gbm_cptac_2021	C3N-02783	C3N-02783	Glioma	Glioblastoma Multiforme	0.0563	15	GBM	Matched	0.5	Left	Parietal, Occipital and Temporal Lobe	
+gbm_cptac_2021	C3N-02784	C3N-02784	Glioma	Glioblastoma Multiforme	0.1349	126	GBM	Matched	4.2	Left	Frontal and Temporal Lobe	
+gbm_cptac_2021	C3N-02785	C3N-02785	Glioma	Glioblastoma Multiforme	0.2036	43	GBM	Matched	1.43333333333	Left	Temporal Lobe	
+gbm_cptac_2021	C3N-02786	C3N-02786	Glioma	Glioblastoma Multiforme	0.4692	24	GBM	Matched	0.8	Left	Frontal Lobe	
+gbm_cptac_2021	C3N-02788	C3N-02788	Glioma	Glioblastoma Multiforme	0.2436	53	GBM	Matched	1.76666666667	Left	Temporal Lobe	
+gbm_cptac_2021	C3N-03070	C3N-03070	Glioma	Glioblastoma Multiforme	0.3464	66	GBM	Matched	2.2	Right	Temporal Lobe	
+gbm_cptac_2021	C3N-03088	C3N-03088	Glioma	Glioblastoma Multiforme	0.0805	13	GBM	Matched	0.433333333333	Right	Occipital Lobe	
+gbm_cptac_2021	C3N-03180	C3N-03180	Glioma	Glioblastoma Multiforme	0.0399	26	GBM	Matched	0.866666666667	Right	Temporal Lobe	
+gbm_cptac_2021	C3N-03182	C3N-03182	Glioma	Glioblastoma Multiforme	0.2031	98	GBM	Matched	3.26666666667	Right	Basal Ganglia	
+gbm_cptac_2021	C3N-03183	C3N-03183	Glioma	Glioblastoma Multiforme	0.2635	27	GBM	Matched	0.9	Left	Temporal Lobe and Basal ganglia and thalamus	
+gbm_cptac_2021	C3N-03184	C3N-03184	Glioma	Glioblastoma Multiforme	0.1292	25	GBM	Matched	0.833333333333	Left	Parietal Lobe	
+gbm_cptac_2021	C3N-03186	C3N-03186	Glioma	Glioblastoma Multiforme	0.1939	53	GBM	Matched	1.8	Right	Occipital and Temporal Lobe	
+gbm_cptac_2021	C3N-03188	C3N-03188	Glioma	Glioblastoma Multiforme	0.2674	39	GBM	Matched	1.3	Bilateral	Frontal Lobe	
+gbm_cptac_2021	C3N-03473	C3N-03473	Glioma	Glioblastoma Multiforme	0.2565	34	GBM	Matched	1.13333333333	Right	Frontal, Parietal and Temporal Lobe	

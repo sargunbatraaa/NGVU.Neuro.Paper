@@ -1,0 +1,24 @@
+string_version,gene_a,axis_a,gene_b,axis_b,is_cross_axis_bridge,bridge_pair,combined_score,escore_experimental,dscore_database,tscore_textmining,ascore_coexpression,nscore,fscore,pscore
+v12.5,DAG1,Axis2_Glymphatic_BBB,SNTA1,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.993,0.732,0.9,0.782,0.075,0.0,0.0,0.0
+v12.5,DMD,Axis2_Glymphatic_BBB,SNTA1,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.999,0.999,0.9,0.897,0.214,0.0,0.0,0.0
+v12.5,GJA1,Axis1_Synaptic,ITGB1,Axis3_Mechanobiology,True,Axis1_Synaptic <-> Axis3_Mechanobiology,0.705,0.071,0.5,0.396,0.075,0.0,0.0,0.0
+v12.5,GJA1,Axis1_Synaptic,TJP1,Axis2_Glymphatic_BBB,True,Axis1_Synaptic <-> Axis2_Glymphatic_BBB,0.999,0.974,0.9,0.684,0.162,0.0,0.0,0.0
+v12.5,DLG4,Axis1_Synaptic,SYN1,Axis1_Synaptic,False,Intra-Axis1_Synaptic,0.906,0.0,0.0,0.881,0.248,0.0,0.0,0.0
+v12.5,GRIA2,Axis1_Synaptic,NLGN3,Axis1_Synaptic,False,Intra-Axis1_Synaptic,0.801,0.0,0.0,0.473,0.638,0.0,0.0,0.0
+v12.5,DLG4,Axis1_Synaptic,GRIA2,Axis1_Synaptic,False,Intra-Axis1_Synaptic,0.999,0.964,0.9,0.787,0.199,0.0,0.0,0.0
+v12.5,PIEZO1,Axis3_Mechanobiology,TRPV4,Axis3_Mechanobiology,False,Intra-Axis3_Mechanobiology,0.787,0.0,0.0,0.78,0.075,0.0,0.0,0.0
+v12.5,HOMER1,Axis1_Synaptic,NLGN3,Axis1_Synaptic,False,Intra-Axis1_Synaptic,0.722,0.0,0.5,0.448,0.075,0.0,0.0,0.0
+v12.5,DLG4,Axis1_Synaptic,HOMER1,Axis1_Synaptic,False,Intra-Axis1_Synaptic,0.942,0.078,0.5,0.874,0.124,0.0,0.0,0.0
+v12.5,DLG4,Axis1_Synaptic,TJP1,Axis2_Glymphatic_BBB,True,Axis1_Synaptic <-> Axis2_Glymphatic_BBB,0.724,0.0,0.0,0.724,0.0,0.0,0.0,0.0
+v12.5,TJP1,Axis2_Glymphatic_BBB,WWTR1,Axis3_Mechanobiology,True,Axis2_Glymphatic_BBB <-> Axis3_Mechanobiology,0.94,0.23,0.9,0.184,0.158,0.0,0.0,0.0
+v12.5,CLDN5,Axis2_Glymphatic_BBB,TJP1,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.992,0.467,0.65,0.962,0.061,0.0,0.0,0.0
+v12.5,DLG4,Axis1_Synaptic,NLGN3,Axis1_Synaptic,False,Intra-Axis1_Synaptic,0.968,0.787,0.5,0.676,0.201,0.0,0.0,0.0
+v12.5,DAG1,Axis2_Glymphatic_BBB,DMD,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.999,0.975,0.9,0.958,0.129,0.0,0.0,0.0
+v12.5,PIEZO2,Axis3_Mechanobiology,TRPV4,Axis3_Mechanobiology,False,Intra-Axis3_Mechanobiology,0.728,0.0,0.0,0.728,0.0,0.0,0.0,0.0
+v12.5,WWTR1,Axis3_Mechanobiology,YAP1,Axis3_Mechanobiology,False,Intra-Axis3_Mechanobiology,0.982,0.778,0.9,0.121,0.191,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,SNTA1,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.943,0.096,0.0,0.935,0.088,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,GJA1,Axis1_Synaptic,True,Axis2_Glymphatic_BBB <-> Axis1_Synaptic,0.894,0.0,0.0,0.887,0.105,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,DMD,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.989,0.088,0.0,0.987,0.07,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,CLDN5,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.721,0.0,0.0,0.66,0.213,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,DAG1,Axis2_Glymphatic_BBB,False,Intra-Axis2_Glymphatic_BBB,0.819,0.159,0.0,0.793,0.0,0.0,0.0,0.0
+v11.5_archival,AQP4,Axis2_Glymphatic_BBB,TRPV4,Axis3_Mechanobiology,True,Axis2_Glymphatic_BBB <-> Axis3_Mechanobiology,0.991,0.182,0.0,0.989,0.0,0.0,0.0,0.0

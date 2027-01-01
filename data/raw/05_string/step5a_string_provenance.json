@@ -1,0 +1,245 @@
+{
+  "fetch_date": "2026-12-29",
+  "primary_version": "12.5",
+  "unmapped_in_v12_5": [
+    "AQP4"
+  ],
+  "provenance": [
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING version metadata",
+      "method": "GET",
+      "url": "https://string-db.org/api/json/version",
+      "file": "data/raw/05_string/string_version.json",
+      "rows": 1,
+      "size_bytes": 84,
+      "sha256": "2ccaf342a8fbcf2db550da164579b675cf3e615c039eaa59c3b67b3448bafa5c",
+      "notes": "version=12.5"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v12.5 ID mapping",
+      "method": "POST",
+      "url": "https://string-db.org/api/tsv/get_string_ids",
+      "file": "data/raw/05_string/string_ids_18genes.tsv",
+      "rows": 17,
+      "size_bytes": 9607,
+      "sha256": "01dd4f8d61f50abe2b41984aa0f4768ad1171b20eea7c7019a349e178b13b637",
+      "notes": "species=9606; 17/18 resolved; unmapped=['AQP4']"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v12.5 PPI interactions (score>=700)",
+      "method": "POST",
+      "url": "https://string-db.org/api/tsv/network",
+      "file": "data/raw/05_string/string_interactions_700.tsv",
+      "rows": 17,
+      "size_bytes": 1643,
+      "sha256": "c7565ba1dfdbeffc8d1b70c0671ee03789448524f3741350e2f73e97b8ea47bf",
+      "notes": "species=9606; required_score=700; 17 mapped nodes"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v12.5 PPI enrichment (score>=700)",
+      "method": "POST",
+      "url": "https://string-db.org/api/json/ppi_enrichment",
+      "file": "data/raw/05_string/string_ppi_enrichment.json",
+      "rows": 1,
+      "size_bytes": 167,
+      "sha256": "52e80695598c204a6a8dbedd4b8278fcb710b70ae7f8c48815bb8112d94fba79",
+      "notes": "{\"number_of_nodes\": 17, \"number_of_edges\": 17, \"average_node_degree\": 2.0, \"local_clustering_coefficient\": 0.345, \"expected_number_of_edges\": 1, \"p_value\": 1.23e-14}"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v12.5 functional enrichment (all categories)",
+      "method": "POST",
+      "url": "https://string-db.org/api/tsv/enrichment",
+      "file": "data/raw/05_string/string_enrichment_all.tsv",
+      "rows": 415,
+      "size_bytes": 97344,
+      "sha256": "1011ada362defc073663374964d5b25e8e9ec7879eecb67f694e831c98dbc40c",
+      "notes": "categories={'Process': 101, 'PMID': 100, 'Component': 56, 'COMPARTMENTS': 36, 'HPO': 22, 'RCTM': 20, 'WikiPathways': 17, 'KEGG': 12, 'Keyword': 12, 'InterPro': 9, 'Function': 9, 'TISSUES': 8, 'DISEASES': 5, 'NetworkNeighborAL': 3, 'Hallmark': 3, 'SMART': 1, 'Pfam': 1}"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v12.5 network SVG (score>=700)",
+      "method": "POST",
+      "url": "https://string-db.org/api/svg/network",
+      "file": "data/raw/05_string/string_network_700.svg",
+      "rows": "-",
+      "size_bytes": 635571,
+      "sha256": "189472bec19c56ee3b9ad2e6c6e9cd75f822e582c1e75f1c1eb8c0e601efb558",
+      "notes": "network_flavor=confidence; 17 mapped nodes"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v12.5 network PNG (score>=700)",
+      "method": "POST",
+      "url": "https://string-db.org/api/highres_image/network",
+      "file": "data/raw/05_string/string_network_700.png",
+      "rows": "-",
+      "size_bytes": 467517,
+      "sha256": "7567237b9c27aca0cb5eb57e84facb090365a0f3a28630c339be662ea929ee55",
+      "notes": "network_flavor=confidence; 17 mapped nodes"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v11.5 archival ID mapping (18/18 incl. AQP4)",
+      "method": "POST",
+      "url": "https://version-11-5.string-db.org/api/tsv/get_string_ids",
+      "file": "data/raw/05_string/string_v11_5_ids_18genes.tsv",
+      "rows": 18,
+      "size_bytes": 9294,
+      "sha256": "ddadc3e2e0b7ec14e14b9d285307c19cb346db6e27db8b6a99b36eaf1108eabc",
+      "notes": "Archival check for unmapped ['AQP4']"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v11.5 archival PPI (score>=700, 18/18 incl. AQP4)",
+      "method": "POST",
+      "url": "https://version-11-5.string-db.org/api/tsv/network",
+      "file": "data/raw/05_string/string_v11_5_interactions_700.tsv",
+      "rows": 46,
+      "size_bytes": 4245,
+      "sha256": "5f36bceea8ffec5c93cad0bb797fee113f891f3fbe9f6870c3f50a315e21cdb6",
+      "notes": "Archival cross-check only; kept separate from v12.5"
+    },
+    {
+      "date": "2026-12-29",
+      "dataset": "STRING v11.5 archival PPI enrichment (score>=700)",
+      "method": "POST",
+      "url": "https://version-11-5.string-db.org/api/json/ppi_enrichment",
+      "file": "data/raw/05_string/string_v11_5_ppi_enrichment.json",
+      "rows": 1,
+      "size_bytes": 163,
+      "sha256": "3bd5702f9b209d89fee8b08d34ed4ab08fbc06ed2d4a850032e0a76ff610f5c5",
+      "notes": "{\"number_of_nodes\": 18, \"number_of_edges\": 23, \"average_node_degree\": 2.56, \"local_clustering_coefficient\": 0.613, \"expected_number_of_edges\": 2, \"p_value\": 0.0}"
+    }
+  ],
+  "ppi_stats_v12_5": [
+    {
+      "number_of_nodes": 17,
+      "number_of_edges": 17,
+      "average_node_degree": 2.0,
+      "local_clustering_coefficient": 0.345,
+      "expected_number_of_edges": 1,
+      "p_value": 1.23e-14
+    }
+  ],
+  "ppi_stats_v11_5": [
+    {
+      "number_of_nodes": 18,
+      "number_of_edges": 23,
+      "average_node_degree": 2.56,
+      "local_clustering_coefficient": 0.613,
+      "expected_number_of_edges": 2,
+      "p_value": 0.0
+    }
+  ],
+  "n_unique_edges_v12_5": 17,
+  "n_cross_axis_bridges_v12_5": 4,
+  "aqp4_edges_v11_5": [
+    {
+      "string_version": "v11.5_archival",
+      "gene_a": "AQP4",
+      "axis_a": "Axis2_Glymphatic_BBB",
+      "gene_b": "SNTA1",
+      "axis_b": "Axis2_Glymphatic_BBB",
+      "is_cross_axis_bridge": false,
+      "bridge_pair": "Intra-Axis2_Glymphatic_BBB",
+      "combined_score": 0.943,
+      "escore_experimental": 0.096,
+      "dscore_database": 0.0,
+      "tscore_textmining": 0.935,
+      "ascore_coexpression": 0.088,
+      "nscore": 0.0,
+      "fscore": 0.0,
+      "pscore": 0.0
+    },
+    {
+      "string_version": "v11.5_archival",
+      "gene_a": "AQP4",
+      "axis_a": "Axis2_Glymphatic_BBB",
+      "gene_b": "GJA1",
+      "axis_b": "Axis1_Synaptic",
+      "is_cross_axis_bridge": true,
+      "bridge_pair": "Axis2_Glymphatic_BBB <-> Axis1_Synaptic",
+      "combined_score": 0.894,
+      "escore_experimental": 0.0,
+      "dscore_database": 0.0,
+      "tscore_textmining": 0.887,
+      "ascore_coexpression": 0.105,
+      "nscore": 0.0,
+      "fscore": 0.0,
+      "pscore": 0.0
+    },
+    {
+      "string_version": "v11.5_archival",
+      "gene_a": "AQP4",
+      "axis_a": "Axis2_Glymphatic_BBB",
+      "gene_b": "DMD",
+      "axis_b": "Axis2_Glymphatic_BBB",
+      "is_cross_axis_bridge": false,
+      "bridge_pair": "Intra-Axis2_Glymphatic_BBB",
+      "combined_score": 0.989,
+      "escore_experimental": 0.088,
+      "dscore_database": 0.0,
+      "tscore_textmining": 0.987,
+      "ascore_coexpression": 0.07,
+      "nscore": 0.0,
+      "fscore": 0.0,
+      "pscore": 0.0
+    },
+    {
+      "string_version": "v11.5_archival",
+      "gene_a": "AQP4",
+      "axis_a": "Axis2_Glymphatic_BBB",
+      "gene_b": "CLDN5",
+      "axis_b": "Axis2_Glymphatic_BBB",
+      "is_cross_axis_bridge": false,
+      "bridge_pair": "Intra-Axis2_Glymphatic_BBB",
+      "combined_score": 0.721,
+      "escore_experimental": 0.0,
+      "dscore_database": 0.0,
+      "tscore_textmining": 0.66,
+      "ascore_coexpression": 0.213,
+      "nscore": 0.0,
+      "fscore": 0.0,
+      "pscore": 0.0
+    },
+    {
+      "string_version": "v11.5_archival",
+      "gene_a": "AQP4",
+      "axis_a": "Axis2_Glymphatic_BBB",
+      "gene_b": "DAG1",
+      "axis_b": "Axis2_Glymphatic_BBB",
+      "is_cross_axis_bridge": false,
+      "bridge_pair": "Intra-Axis2_Glymphatic_BBB",
+      "combined_score": 0.819,
+      "escore_experimental": 0.159,
+      "dscore_database": 0.0,
+      "tscore_textmining": 0.793,
+      "ascore_coexpression": 0.0,
+      "nscore": 0.0,
+      "fscore": 0.0,
+      "pscore": 0.0
+    },
+    {
+      "string_version": "v11.5_archival",
+      "gene_a": "AQP4",
+      "axis_a": "Axis2_Glymphatic_BBB",
+      "gene_b": "TRPV4",
+      "axis_b": "Axis3_Mechanobiology",
+      "is_cross_axis_bridge": true,
+      "bridge_pair": "Axis2_Glymphatic_BBB <-> Axis3_Mechanobiology",
+      "combined_score": 0.991,
+      "escore_experimental": 0.182,
+      "dscore_database": 0.0,
+      "tscore_textmining": 0.989,
+      "ascore_coexpression": 0.0,
+      "nscore": 0.0,
+      "fscore": 0.0,
+      "pscore": 0.0
+    }
+  ]
+}

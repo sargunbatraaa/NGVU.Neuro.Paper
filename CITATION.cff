@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, data manifest, or manuscript, please cite it using the metadata below."
+type: software
+title: "Multi-Omic Regulatory Decoupling Across the Neuro-Glial-Vascular Interface in Human Glioma"
+version: "1.0.0"
+date-released: 2026-12-31
+license: MIT
+repository-code: "https://github.com/sargunbatraaa/NGVU.Neuro.Paper"
+doi: 10.5281/zenodo.25834741
+authors:
+  - family-names: "Batra"
+    given-names: "Sargunsingh Jasmeetsingh"
+    orcid: "https://orcid.org/0009-0002-8314-6947"
+    affiliation: "Institute of Biosciences and Technology (IBT), MGM University, Chhatrapati Sambhajinagar, Maharashtra, India"
+keywords:
+  - glioma
+  - glioblastoma
+  - neuro-glial-vascular unit
+  - multi-omics
+  - proteogenomics
+  - phosphoproteomics
+  - single-cell RNA-seq
+  - CPTAC-GBM
+  - TCGA
+  - blood-brain barrier
+  - mechanobiology

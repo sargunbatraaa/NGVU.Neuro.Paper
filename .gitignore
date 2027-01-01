@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/04_tisch2/*.h5
+data/raw/05_cgga/GSE16011_series_matrix.txt.gz
+data/raw/05_cgga/GSE68848_series_matrix.txt.gz

@@ -1,0 +1,415 @@
+cohort	axis	gene	cell_type	n_cells	n_expressing	pct_expressing	mean_lncp10k	median_lncp10k	mean_pos_lncp10k	matrix_status
+Glioma_GSE138794	Synaptic	NLGN3	Astrocyte	3620	431.0	11.906	0.13731	0.0	1.15327	Present
+Glioma_GSE138794	Synaptic	NLGN3	Endothelial	212	42.0	19.811	0.12794	0.0	0.64578	Present
+Glioma_GSE138794	Synaptic	NLGN3	Malignant	11846	3761.0	31.749	0.29783	0.0	0.93806	Present
+Glioma_GSE138794	Synaptic	NLGN3	Mono/Macro	1262	73.0	5.784	0.04809	0.0	0.83138	Present
+Glioma_GSE138794	Synaptic	NLGN3	Oligodendrocyte	1518	245.0	16.14	0.18924	0.0	1.17253	Present
+Glioma_GSE138794	Synaptic	DLG4	Astrocyte	3620	317.0	8.757	0.10356	0.0	1.18264	Present
+Glioma_GSE138794	Synaptic	DLG4	Endothelial	212	29.0	13.679	0.08062	0.0	0.58934	Present
+Glioma_GSE138794	Synaptic	DLG4	Malignant	11846	1128.0	9.522	0.06686	0.0	0.70211	Present
+Glioma_GSE138794	Synaptic	DLG4	Mono/Macro	1262	45.0	3.566	0.03188	0.0	0.89406	Present
+Glioma_GSE138794	Synaptic	DLG4	Oligodendrocyte	1518	45.0	2.964	0.03429	0.0	1.1568	Present
+Glioma_GSE138794	Synaptic	GRIA2	Astrocyte	3620	834.0	23.039	0.31962	0.0	1.38733	Present
+Glioma_GSE138794	Synaptic	GRIA2	Endothelial	212	45.0	21.226	0.15841	0.0	0.74631	Present
+Glioma_GSE138794	Synaptic	GRIA2	Malignant	11846	6487.0	54.761	0.7878	0.64141	1.43862	Present
+Glioma_GSE138794	Synaptic	GRIA2	Mono/Macro	1262	169.0	13.391	0.12226	0.0	0.91299	Present
+Glioma_GSE138794	Synaptic	GRIA2	Oligodendrocyte	1518	339.0	22.332	0.28089	0.0	1.25779	Present
+Glioma_GSE138794	Synaptic	HOMER1	Astrocyte	3620	249.0	6.878	0.07978	0.0	1.1598	Present
+Glioma_GSE138794	Synaptic	HOMER1	Endothelial	212	48.0	22.642	0.16542	0.0	0.73061	Present
+Glioma_GSE138794	Synaptic	HOMER1	Malignant	11846	1444.0	12.19	0.1022	0.0	0.83838	Present
+Glioma_GSE138794	Synaptic	HOMER1	Mono/Macro	1262	73.0	5.784	0.05115	0.0	0.88427	Present
+Glioma_GSE138794	Synaptic	HOMER1	Oligodendrocyte	1518	43.0	2.833	0.03129	0.0	1.10462	Present
+Glioma_GSE138794	Synaptic	SYN1	Astrocyte	3620	188.0	5.193	0.07009	0.0	1.34956	Present
+Glioma_GSE138794	Synaptic	SYN1	Endothelial	212	10.0	4.717	0.03815	0.0	0.80883	Present
+Glioma_GSE138794	Synaptic	SYN1	Malignant	11846	684.0	5.774	0.04957	0.0	0.85844	Present
+Glioma_GSE138794	Synaptic	SYN1	Mono/Macro	1262	19.0	1.506	0.01369	0.0	0.90905	Present
+Glioma_GSE138794	Synaptic	SYN1	Oligodendrocyte	1518	10.0	0.659	0.00634	0.0	0.96281	Present
+Glioma_GSE138794	Synaptic	GJA1	Astrocyte	3620	1849.0	51.077	0.9431	0.79276	1.84642	Present
+Glioma_GSE138794	Synaptic	GJA1	Endothelial	212	113.0	53.302	0.46281	0.27764	0.86828	Present
+Glioma_GSE138794	Synaptic	GJA1	Malignant	11846	1730.0	14.604	0.17983	0.0	1.23137	Present
+Glioma_GSE138794	Synaptic	GJA1	Mono/Macro	1262	233.0	18.463	0.17684	0.0	0.95783	Present
+Glioma_GSE138794	Synaptic	GJA1	Oligodendrocyte	1518	77.0	5.072	0.04974	0.0	0.98052	Present
+Glioma_GSE138794	Glymphatic-BBB	AQP4	Astrocyte	3620	2411.0	66.602	1.36972	1.63195	2.05657	Present
+Glioma_GSE138794	Glymphatic-BBB	AQP4	Endothelial	212	33.0	15.566	0.16294	0.0	1.04678	Present
+Glioma_GSE138794	Glymphatic-BBB	AQP4	Malignant	11846	2112.0	17.829	0.1927	0.0	1.08082	Present
+Glioma_GSE138794	Glymphatic-BBB	AQP4	Mono/Macro	1262	261.0	20.681	0.20916	0.0	1.01135	Present
+Glioma_GSE138794	Glymphatic-BBB	AQP4	Oligodendrocyte	1518	29.0	1.91	0.01688	0.0	0.8836	Present
+Glioma_GSE138794	Glymphatic-BBB	SNTA1	Astrocyte	3620	481.0	13.287	0.16521	0.0	1.24338	Present
+Glioma_GSE138794	Glymphatic-BBB	SNTA1	Endothelial	212	13.0	6.132	0.04188	0.0	0.68294	Present
+Glioma_GSE138794	Glymphatic-BBB	SNTA1	Malignant	11846	494.0	4.17	0.03033	0.0	0.72731	Present
+Glioma_GSE138794	Glymphatic-BBB	SNTA1	Mono/Macro	1262	34.0	2.694	0.02225	0.0	0.82572	Present
+Glioma_GSE138794	Glymphatic-BBB	SNTA1	Oligodendrocyte	1518	67.0	4.414	0.04474	0.0	1.01364	Present
+Glioma_GSE138794	Glymphatic-BBB	DAG1	Astrocyte	3620	512.0	14.144	0.1558	0.0	1.10158	Present
+Glioma_GSE138794	Glymphatic-BBB	DAG1	Endothelial	212	79.0	37.264	0.26706	0.0	0.71666	Present
+Glioma_GSE138794	Glymphatic-BBB	DAG1	Malignant	11846	2414.0	20.378	0.16643	0.0	0.8167	Present
+Glioma_GSE138794	Glymphatic-BBB	DAG1	Mono/Macro	1262	72.0	5.705	0.04826	0.0	0.84581	Present
+Glioma_GSE138794	Glymphatic-BBB	DAG1	Oligodendrocyte	1518	133.0	8.762	0.10362	0.0	1.18269	Present
+Glioma_GSE138794	Glymphatic-BBB	DMD	Astrocyte	3620	120.0	3.315	0.0393	0.0	1.18549	Present
+Glioma_GSE138794	Glymphatic-BBB	DMD	Endothelial	212	56.0	26.415	0.21092	0.0	0.79849	Present
+Glioma_GSE138794	Glymphatic-BBB	DMD	Malignant	11846	2499.0	21.096	0.17491	0.0	0.82914	Present
+Glioma_GSE138794	Glymphatic-BBB	DMD	Mono/Macro	1262	38.0	3.011	0.02739	0.0	0.90976	Present
+Glioma_GSE138794	Glymphatic-BBB	DMD	Oligodendrocyte	1518	203.0	13.373	0.16338	0.0	1.22173	Present
+Glioma_GSE138794	Glymphatic-BBB	CLDN5	Astrocyte	3620	624.0	17.238	0.23842	0.0	1.38312	Present
+Glioma_GSE138794	Glymphatic-BBB	CLDN5	Endothelial	212	190.0	89.623	3.43876	4.02806	3.83694	Present
+Glioma_GSE138794	Glymphatic-BBB	CLDN5	Malignant	11846	1815.0	15.322	0.12033	0.0	0.78535	Present
+Glioma_GSE138794	Glymphatic-BBB	CLDN5	Mono/Macro	1262	144.0	11.41	0.10153	0.0	0.88979	Present
+Glioma_GSE138794	Glymphatic-BBB	CLDN5	Oligodendrocyte	1518	56.0	3.689	0.03766	0.0	1.02082	Present
+Glioma_GSE138794	Glymphatic-BBB	TJP1	Astrocyte	3620	822.0	22.707	0.27702	0.0	1.21998	Present
+Glioma_GSE138794	Glymphatic-BBB	TJP1	Endothelial	212	151.0	71.226	0.91824	1.02462	1.28918	Present
+Glioma_GSE138794	Glymphatic-BBB	TJP1	Malignant	11846	4750.0	40.098	0.40446	0.0	1.00868	Present
+Glioma_GSE138794	Glymphatic-BBB	TJP1	Mono/Macro	1262	157.0	12.441	0.1143	0.0	0.91875	Present
+Glioma_GSE138794	Glymphatic-BBB	TJP1	Oligodendrocyte	1518	792.0	52.174	0.73866	0.77344	1.41576	Present
+Glioma_GSE138794	Mechanobiology	PIEZO1	Astrocyte	3620	54.0	1.492	0.00944	0.0	0.63267	Present
+Glioma_GSE138794	Mechanobiology	PIEZO1	Endothelial	212	66.0	31.132	0.20053	0.0	0.64412	Present
+Glioma_GSE138794	Mechanobiology	PIEZO1	Malignant	11846	513.0	4.331	0.02999	0.0	0.69251	Present
+Glioma_GSE138794	Mechanobiology	PIEZO1	Mono/Macro	1262	128.0	10.143	0.09098	0.0	0.89696	Present
+Glioma_GSE138794	Mechanobiology	PIEZO1	Oligodendrocyte	1518	57.0	3.755	0.0405	0.0	1.07854	Present
+Glioma_GSE138794	Mechanobiology	PIEZO2	Astrocyte	3620	4.0	0.11	0.00057	0.0	0.51593	Present
+Glioma_GSE138794	Mechanobiology	PIEZO2	Endothelial	212	0.0	0.0	0.0	0.0		Present
+Glioma_GSE138794	Mechanobiology	PIEZO2	Malignant	11846	82.0	0.692	0.00411	0.0	0.59422	Present
+Glioma_GSE138794	Mechanobiology	PIEZO2	Mono/Macro	1262	5.0	0.396	0.00404	0.0	1.01958	Present
+Glioma_GSE138794	Mechanobiology	PIEZO2	Oligodendrocyte	1518	425.0	27.997	0.35987	0.0	1.28538	Present
+Glioma_GSE138794	Mechanobiology	TRPV4	Astrocyte	3620						Not in Matrix
+Glioma_GSE138794	Mechanobiology	TRPV4	Endothelial	212						Not in Matrix
+Glioma_GSE138794	Mechanobiology	TRPV4	Malignant	11846						Not in Matrix
+Glioma_GSE138794	Mechanobiology	TRPV4	Mono/Macro	1262						Not in Matrix
+Glioma_GSE138794	Mechanobiology	TRPV4	Oligodendrocyte	1518						Not in Matrix
+Glioma_GSE138794	Mechanobiology	YAP1	Astrocyte	3620	381.0	10.525	0.12192	0.0	1.15842	Present
+Glioma_GSE138794	Mechanobiology	YAP1	Endothelial	212	25.0	11.792	0.0751	0.0	0.63686	Present
+Glioma_GSE138794	Mechanobiology	YAP1	Malignant	11846	388.0	3.275	0.02379	0.0	0.72619	Present
+Glioma_GSE138794	Mechanobiology	YAP1	Mono/Macro	1262	47.0	3.724	0.03023	0.0	0.81178	Present
+Glioma_GSE138794	Mechanobiology	YAP1	Oligodendrocyte	1518	2.0	0.132	0.00136	0.0	1.03506	Present
+Glioma_GSE138794	Mechanobiology	WWTR1	Astrocyte	3620	924.0	25.525	0.39042	0.0	1.52955	Present
+Glioma_GSE138794	Mechanobiology	WWTR1	Endothelial	212	131.0	61.792	0.69622	0.84476	1.1267	Present
+Glioma_GSE138794	Mechanobiology	WWTR1	Malignant	11846	1612.0	13.608	0.11586	0.0	0.85144	Present
+Glioma_GSE138794	Mechanobiology	WWTR1	Mono/Macro	1262	96.0	7.607	0.07357	0.0	0.96711	Present
+Glioma_GSE138794	Mechanobiology	WWTR1	Oligodendrocyte	1518	45.0	2.964	0.03431	0.0	1.15743	Present
+Glioma_GSE138794	Mechanobiology	ITGB1	Astrocyte	3620	455.0	12.569	0.14585	0.0	1.16036	Present
+Glioma_GSE138794	Mechanobiology	ITGB1	Endothelial	212	178.0	83.962	1.39719	1.5523	1.66408	Present
+Glioma_GSE138794	Mechanobiology	ITGB1	Malignant	11846	4060.0	34.273	0.3338	0.0	0.97395	Present
+Glioma_GSE138794	Mechanobiology	ITGB1	Mono/Macro	1262	674.0	53.407	0.59109	0.64035	1.10676	Present
+Glioma_GSE138794	Mechanobiology	ITGB1	Oligodendrocyte	1518	666.0	43.874	0.58954	0.0	1.34373	Present
+Glioma_GSE84465	Synaptic	NLGN3	AC-like Malignant	1019	378.0	37.095	0.4499	0.0	1.21284	Present
+Glioma_GSE84465	Synaptic	NLGN3	Astrocyte	66	55.0	83.333	1.34285	1.49697	1.61142	Present
+Glioma_GSE84465	Synaptic	NLGN3	Malignant	64	32.0	50.0	0.45379	0.00863	0.90758	Present
+Glioma_GSE84465	Synaptic	NLGN3	Mono/Macro	1843	64.0	3.473	0.02611	0.0	0.75194	Present
+Glioma_GSE84465	Synaptic	NLGN3	Neuron	20	14.0	70.0	0.71323	0.52192	1.0189	Present
+Glioma_GSE84465	Synaptic	NLGN3	OPC	394	372.0	94.416	2.33041	2.522	2.46823	Present
+Glioma_GSE84465	Synaptic	NLGN3	Oligodendrocyte	80	29.0	36.25	0.51485	0.0	1.42029	Present
+Glioma_GSE84465	Synaptic	NLGN3	Vascular	47	1.0	2.128	0.00084	0.0	0.03927	Present
+Glioma_GSE84465	Synaptic	NLGN3	All_Malignant (pooled)	1083	410.0	37.858	0.45013	0.0	1.18901	Present
+Glioma_GSE84465	Synaptic	DLG4	AC-like Malignant	1019	176.0	17.272	0.05365	0.0	0.31064	Present
+Glioma_GSE84465	Synaptic	DLG4	Astrocyte	66	8.0	12.121	0.08231	0.0	0.67906	Present
+Glioma_GSE84465	Synaptic	DLG4	Malignant	64	11.0	17.188	0.06997	0.0	0.40709	Present
+Glioma_GSE84465	Synaptic	DLG4	Mono/Macro	1843	236.0	12.805	0.06645	0.0	0.51891	Present
+Glioma_GSE84465	Synaptic	DLG4	Neuron	20	10.0	50.0	0.17733	0.00593	0.35465	Present
+Glioma_GSE84465	Synaptic	DLG4	OPC	394	75.0	19.036	0.07968	0.0	0.41858	Present
+Glioma_GSE84465	Synaptic	DLG4	Oligodendrocyte	80	3.0	3.75	0.002	0.0	0.05322	Present
+Glioma_GSE84465	Synaptic	DLG4	Vascular	47	4.0	8.511	0.05698	0.0	0.66957	Present
+Glioma_GSE84465	Synaptic	DLG4	All_Malignant (pooled)	1083	187.0	17.267	0.05462	0.0	0.31631	Present
+Glioma_GSE84465	Synaptic	GRIA2	AC-like Malignant	1019	302.0	29.637	0.29014	0.0	0.97898	Present
+Glioma_GSE84465	Synaptic	GRIA2	Astrocyte	66	54.0	81.818	0.9463	0.85061	1.15659	Present
+Glioma_GSE84465	Synaptic	GRIA2	Malignant	64	11.0	17.188	0.14241	0.0	0.82858	Present
+Glioma_GSE84465	Synaptic	GRIA2	Mono/Macro	1843	13.0	0.705	0.0019	0.0	0.26929	Present
+Glioma_GSE84465	Synaptic	GRIA2	Neuron	20	18.0	90.0	1.30897	1.35019	1.45441	Present
+Glioma_GSE84465	Synaptic	GRIA2	OPC	394	362.0	91.878	1.60036	1.72687	1.74182	Present
+Glioma_GSE84465	Synaptic	GRIA2	Oligodendrocyte	80	35.0	43.75	0.39251	0.0	0.89716	Present
+Glioma_GSE84465	Synaptic	GRIA2	Vascular	47	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Synaptic	GRIA2	All_Malignant (pooled)	1083	313.0	28.901	0.28141	0.0	0.9737	Present
+Glioma_GSE84465	Synaptic	HOMER1	AC-like Malignant	1019	137.0	13.445	0.0721	0.0	0.53629	Present
+Glioma_GSE84465	Synaptic	HOMER1	Astrocyte	66	1.0	1.515	0.00474	0.0	0.31311	Present
+Glioma_GSE84465	Synaptic	HOMER1	Malignant	64	6.0	9.375	0.05485	0.0	0.58502	Present
+Glioma_GSE84465	Synaptic	HOMER1	Mono/Macro	1843	185.0	10.038	0.09149	0.0	0.91142	Present
+Glioma_GSE84465	Synaptic	HOMER1	Neuron	20	7.0	35.0	0.12684	0.0	0.3624	Present
+Glioma_GSE84465	Synaptic	HOMER1	OPC	394	52.0	13.198	0.08088	0.0	0.6128	Present
+Glioma_GSE84465	Synaptic	HOMER1	Oligodendrocyte	80	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Synaptic	HOMER1	Vascular	47	4.0	8.511	0.04736	0.0	0.55647	Present
+Glioma_GSE84465	Synaptic	HOMER1	All_Malignant (pooled)	1083	143.0	13.204	0.07108	0.0	0.53834	Present
+Glioma_GSE84465	Synaptic	SYN1	AC-like Malignant	1019	65.0	6.379	0.02778	0.0	0.43548	Present
+Glioma_GSE84465	Synaptic	SYN1	Astrocyte	66	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Synaptic	SYN1	Malignant	64	4.0	6.25	0.01728	0.0	0.27648	Present
+Glioma_GSE84465	Synaptic	SYN1	Mono/Macro	1843	23.0	1.248	0.00555	0.0	0.44468	Present
+Glioma_GSE84465	Synaptic	SYN1	Neuron	20	18.0	90.0	1.16078	1.2711	1.28975	Present
+Glioma_GSE84465	Synaptic	SYN1	OPC	394	112.0	28.426	0.19571	0.0	0.68847	Present
+Glioma_GSE84465	Synaptic	SYN1	Oligodendrocyte	80	1.0	1.25	0.0036	0.0	0.28811	Present
+Glioma_GSE84465	Synaptic	SYN1	Vascular	47	2.0	4.255	0.02318	0.0	0.54474	Present
+Glioma_GSE84465	Synaptic	SYN1	All_Malignant (pooled)	1083	69.0	6.371	0.02716	0.0	0.42627	Present
+Glioma_GSE84465	Synaptic	GJA1	AC-like Malignant	1019	538.0	52.797	0.6294	0.04062	1.19212	Present
+Glioma_GSE84465	Synaptic	GJA1	Astrocyte	66	66.0	100.0	2.65922	2.82691	2.65922	Present
+Glioma_GSE84465	Synaptic	GJA1	Malignant	64	13.0	20.312	0.08302	0.0	0.40871	Present
+Glioma_GSE84465	Synaptic	GJA1	Mono/Macro	1843	11.0	0.597	0.00306	0.0	0.51304	Present
+Glioma_GSE84465	Synaptic	GJA1	Neuron	20	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Synaptic	GJA1	OPC	394	3.0	0.761	0.00018	0.0	0.0237	Present
+Glioma_GSE84465	Synaptic	GJA1	Oligodendrocyte	80	1.0	1.25	0.00764	0.0	0.61132	Present
+Glioma_GSE84465	Synaptic	GJA1	Vascular	47	12.0	25.532	0.28927	0.0	1.13299	Present
+Glioma_GSE84465	Synaptic	GJA1	All_Malignant (pooled)	1083	551.0	50.877	0.59711	0.02237	1.17364	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	AC-like Malignant	1019	667.0	65.456	1.49605	1.58377	2.28557	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	Astrocyte	66	66.0	100.0	3.5937	3.61021	3.5937	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	Malignant	64	45.0	70.312	1.29479	1.4694	1.84148	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	Mono/Macro	1843	12.0	0.651	0.00362	0.0	0.5567	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	Neuron	20	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	OPC	394	27.0	6.853	0.04789	0.0	0.69884	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	Oligodendrocyte	80	1.0	1.25	0.03372	0.0	2.69738	Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	Vascular	47	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Glymphatic-BBB	AQP4	All_Malignant (pooled)	1083	712.0	65.743	1.48416	1.52415	2.2575	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	AC-like Malignant	1019	278.0	27.282	0.31488	0.0	1.15417	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	Astrocyte	66	58.0	87.879	1.47894	1.44215	1.68293	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	Malignant	64	10.0	15.625	0.14039	0.0	0.89851	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	Mono/Macro	1843	34.0	1.845	0.01145	0.0	0.62045	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	Neuron	20	4.0	20.0	0.11328	0.0	0.56639	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	OPC	394	17.0	4.315	0.06288	0.0	1.45745	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	Oligodendrocyte	80	3.0	3.75	0.06506	0.0	1.73502	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	Vascular	47	3.0	6.383	0.04445	0.0	0.69639	Present
+Glioma_GSE84465	Glymphatic-BBB	SNTA1	All_Malignant (pooled)	1083	288.0	26.593	0.30457	0.0	1.14529	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	AC-like Malignant	1019	579.0	56.82	0.599	0.13611	1.0542	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	Astrocyte	66	59.0	89.394	1.40427	1.48653	1.57088	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	Malignant	64	33.0	51.562	0.46699	0.03398	0.90568	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	Mono/Macro	1843	146.0	7.922	0.03723	0.0	0.46992	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	Neuron	20	13.0	65.0	0.5186	0.28023	0.79784	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	OPC	394	268.0	68.02	0.79137	0.49418	1.16343	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	Oligodendrocyte	80	14.0	17.5	0.11031	0.0	0.63033	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	Vascular	47	20.0	42.553	0.3629	0.0	0.85282	Present
+Glioma_GSE84465	Glymphatic-BBB	DAG1	All_Malignant (pooled)	1083	612.0	56.51	0.5912	0.13231	1.04619	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	AC-like Malignant	1019	403.0	39.549	0.41821	0.0	1.05745	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	Astrocyte	66	33.0	50.0	0.67866	0.01281	1.35732	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	Malignant	64	17.0	26.562	0.1679	0.0	0.63209	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	Mono/Macro	1843	68.0	3.69	0.02027	0.0	0.54933	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	Neuron	20	13.0	65.0	0.46779	0.08319	0.71968	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	OPC	394	159.0	40.355	0.49777	0.0	1.23348	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	Oligodendrocyte	80	16.0	20.0	0.29736	0.0	1.4868	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	Vascular	47	11.0	23.404	0.2427	0.0	1.037	Present
+Glioma_GSE84465	Glymphatic-BBB	DMD	All_Malignant (pooled)	1083	420.0	38.781	0.40341	0.0	1.04023	Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	AC-like Malignant	1019	28.0	2.748	0.02691	0.0	0.97927	Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	Astrocyte	66	2.0	3.03	0.02741	0.0	0.90463	Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	Malignant	64	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	Mono/Macro	1843	1.0	0.054	0.00014	0.0	0.26695	Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	Neuron	20	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	OPC	394	1.0	0.254	0.00393	0.0	1.54673	Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	Oligodendrocyte	80	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	Vascular	47	12.0	25.532	0.89584	0.0	3.5087	Present
+Glioma_GSE84465	Glymphatic-BBB	CLDN5	All_Malignant (pooled)	1083	28.0	2.585	0.02532	0.0	0.97927	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	AC-like Malignant	1019	691.0	67.812	0.80754	0.45838	1.19086	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	Astrocyte	66	57.0	86.364	1.17484	1.16731	1.36034	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	Malignant	64	50.0	78.125	0.71861	0.57578	0.91982	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	Mono/Macro	1843	187.0	10.147	0.0901	0.0	0.88801	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	Neuron	20	10.0	50.0	0.32241	0.04735	0.64481	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	OPC	394	302.0	76.65	1.07081	0.91009	1.39702	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	Oligodendrocyte	80	59.0	73.75	1.22409	1.19679	1.65978	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	Vascular	47	37.0	78.723	1.4346	1.37398	1.82233	Present
+Glioma_GSE84465	Glymphatic-BBB	TJP1	All_Malignant (pooled)	1083	741.0	68.421	0.80229	0.46971	1.17257	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	AC-like Malignant	1019	235.0	23.062	0.22105	0.0	0.95853	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	Astrocyte	66	29.0	43.939	0.32855	0.0	0.74773	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	Malignant	64	11.0	17.188	0.11579	0.0	0.67368	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	Mono/Macro	1843	575.0	31.199	0.28631	0.0	0.91767	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	Neuron	20	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	OPC	394	116.0	29.442	0.37205	0.0	1.26369	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	Oligodendrocyte	80	2.0	2.5	0.01353	0.0	0.54111	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	Vascular	47	16.0	34.043	0.32074	0.0	0.94218	Present
+Glioma_GSE84465	Mechanobiology	PIEZO1	All_Malignant (pooled)	1083	246.0	22.715	0.21483	0.0	0.94579	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	AC-like Malignant	1019	6.0	0.589	0.00619	0.0	1.05067	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	Astrocyte	66	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	Malignant	64	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	Mono/Macro	1843	15.0	0.814	0.0058	0.0	0.71213	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	Neuron	20	1.0	5.0	0.04886	0.0	0.97729	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	OPC	394	1.0	0.254	4e-05	0.0	0.01428	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	Oligodendrocyte	80	20.0	25.0	0.27556	0.0	1.10224	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	Vascular	47	7.0	14.894	0.09999	0.0	0.67137	Present
+Glioma_GSE84465	Mechanobiology	PIEZO2	All_Malignant (pooled)	1083	6.0	0.554	0.00582	0.0	1.05067	Present
+Glioma_GSE84465	Mechanobiology	TRPV4	AC-like Malignant	1019	3.0	0.294	0.00039	0.0	0.13134	Present
+Glioma_GSE84465	Mechanobiology	TRPV4	Astrocyte	66	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	TRPV4	Malignant	64	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	TRPV4	Mono/Macro	1843	65.0	3.527	0.02253	0.0	0.63875	Present
+Glioma_GSE84465	Mechanobiology	TRPV4	Neuron	20	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	TRPV4	OPC	394	3.0	0.761	0.00467	0.0	0.61295	Present
+Glioma_GSE84465	Mechanobiology	TRPV4	Oligodendrocyte	80	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	TRPV4	Vascular	47	1.0	2.128	0.01668	0.0	0.78388	Present
+Glioma_GSE84465	Mechanobiology	TRPV4	All_Malignant (pooled)	1083	3.0	0.277	0.00036	0.0	0.13134	Present
+Glioma_GSE84465	Mechanobiology	YAP1	AC-like Malignant	1019	285.0	27.969	0.17359	0.0	0.62065	Present
+Glioma_GSE84465	Mechanobiology	YAP1	Astrocyte	66	21.0	31.818	0.13636	0.0	0.42856	Present
+Glioma_GSE84465	Mechanobiology	YAP1	Malignant	64	19.0	29.688	0.16425	0.0	0.55328	Present
+Glioma_GSE84465	Mechanobiology	YAP1	Mono/Macro	1843	19.0	1.031	0.00347	0.0	0.33661	Present
+Glioma_GSE84465	Mechanobiology	YAP1	Neuron	20	0.0	0.0	0.0	0.0		Present
+Glioma_GSE84465	Mechanobiology	YAP1	OPC	394	2.0	0.508	0.00127	0.0	0.24955	Present
+Glioma_GSE84465	Mechanobiology	YAP1	Oligodendrocyte	80	2.0	2.5	0.00075	0.0	0.03	Present
+Glioma_GSE84465	Mechanobiology	YAP1	Vascular	47	8.0	17.021	0.11475	0.0	0.67417	Present
+Glioma_GSE84465	Mechanobiology	YAP1	All_Malignant (pooled)	1083	304.0	28.07	0.17304	0.0	0.61644	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	AC-like Malignant	1019	537.0	52.699	0.81284	0.06902	1.54243	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	Astrocyte	66	11.0	16.667	0.09299	0.0	0.55797	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	Malignant	64	25.0	39.062	0.52811	0.0	1.35196	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	Mono/Macro	1843	42.0	2.279	0.00904	0.0	0.3967	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	Neuron	20	2.0	10.0	0.00184	0.0	0.01837	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	OPC	394	9.0	2.284	0.03931	0.0	1.72088	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	Oligodendrocyte	80	5.0	6.25	0.03298	0.0	0.52764	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	Vascular	47	34.0	72.34	1.1881	1.20827	1.64237	Present
+Glioma_GSE84465	Mechanobiology	WWTR1	All_Malignant (pooled)	1083	562.0	51.893	0.79602	0.03789	1.53396	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	AC-like Malignant	1019	366.0	35.918	0.31878	0.0	0.88753	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	Astrocyte	66	12.0	18.182	0.07362	0.0	0.40488	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	Malignant	64	30.0	46.875	0.32289	0.0	0.68883	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	Mono/Macro	1843	937.0	50.841	0.43024	0.02657	0.84625	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	Neuron	20	6.0	30.0	0.16021	0.0	0.53404	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	OPC	394	111.0	28.173	0.23176	0.0	0.82264	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	Oligodendrocyte	80	33.0	41.25	0.49807	0.0	1.20745	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	Vascular	47	38.0	80.851	1.45279	1.43399	1.79688	Present
+Glioma_GSE84465	Mechanobiology	ITGB1	All_Malignant (pooled)	1083	396.0	36.565	0.31902	0.0	0.87248	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	AC-like Malignant	262	51.0	19.466	0.13631	0.0	0.70027	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	CD8Tex	197	4.0	2.03	0.02622	0.0	1.29146	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	MES-like Malignant	5203	894.0	17.182	0.09651	0.0	0.5617	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	Malignant	367	54.0	14.714	0.12828	0.0	0.87182	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	Mono/Macro	3969	51.0	1.285	0.01042	0.0	0.81121	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	NPC-like Malignant	1368	147.0	10.746	0.11001	0.0	1.0238	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	OPC-like Malignant	1798	512.0	28.476	0.27868	0.0	0.97863	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	Oligodendrocyte	394	77.0	19.543	0.23033	0.0	1.17859	Present
+Glioma_GSE131928_10X	Synaptic	NLGN3	All_Malignant (pooled)	8998	1658.0	18.426	0.13742	0.0	0.74578	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	AC-like Malignant	262	14.0	5.344	0.02878	0.0	0.53866	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	CD8Tex	197	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Synaptic	DLG4	MES-like Malignant	5203	855.0	16.433	0.07682	0.0	0.46747	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	Malignant	367	26.0	7.084	0.05575	0.0	0.78687	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	Mono/Macro	3969	80.0	2.016	0.01492	0.0	0.7401	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	NPC-like Malignant	1368	162.0	11.842	0.12591	0.0	1.06321	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	OPC-like Malignant	1798	111.0	6.174	0.05108	0.0	0.82748	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	Oligodendrocyte	394	11.0	2.792	0.03352	0.0	1.20071	Present
+Glioma_GSE131928_10X	Synaptic	DLG4	All_Malignant (pooled)	8998	1168.0	12.981	0.07688	0.0	0.59227	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	AC-like Malignant	262	82.0	31.298	0.27485	0.0	0.87817	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	CD8Tex	197	2.0	1.015	0.0104	0.0	1.02419	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	MES-like Malignant	5203	1260.0	24.217	0.15005	0.0	0.61959	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	Malignant	367	86.0	23.433	0.26953	0.0	1.15021	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	Mono/Macro	3969	59.0	1.487	0.01181	0.0	0.79449	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	NPC-like Malignant	1368	701.0	51.243	0.67567	0.60865	1.31857	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	OPC-like Malignant	1798	907.0	50.445	0.60906	0.34494	1.20737	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	Oligodendrocyte	394	44.0	11.168	0.1233	0.0	1.10405	Present
+Glioma_GSE131928_10X	Synaptic	GRIA2	All_Malignant (pooled)	8998	3036.0	33.741	0.33019	0.0	0.97859	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	AC-like Malignant	262	32.0	12.214	0.08163	0.0	0.66834	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	CD8Tex	197	2.0	1.015	0.01152	0.0	1.13502	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	MES-like Malignant	5203	1767.0	33.961	0.24621	0.0	0.72497	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	Malignant	367	40.0	10.899	0.10535	0.0	0.96658	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	Mono/Macro	3969	229.0	5.77	0.04445	0.0	0.77045	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	NPC-like Malignant	1368	263.0	19.225	0.2003	0.0	1.04186	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	OPC-like Malignant	1798	257.0	14.294	0.12653	0.0	0.88523	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	Oligodendrocyte	394	3.0	0.761	0.00632	0.0	0.83033	Present
+Glioma_GSE131928_10X	Synaptic	HOMER1	All_Malignant (pooled)	8998	2359.0	26.217	0.20478	0.0	0.78109	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	AC-like Malignant	262	7.0	2.672	0.01567	0.0	0.58658	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	CD8Tex	197	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Synaptic	SYN1	MES-like Malignant	5203	161.0	3.094	0.01501	0.0	0.48501	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	Malignant	367	16.0	4.36	0.03732	0.0	0.85608	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	Mono/Macro	3969	17.0	0.428	0.0027	0.0	0.63054	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	NPC-like Malignant	1368	233.0	17.032	0.17682	0.0	1.03813	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	OPC-like Malignant	1798	88.0	4.894	0.04274	0.0	0.87326	Present
+Glioma_GSE131928_10X	Synaptic	SYN1	Oligodendrocyte	394	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Synaptic	SYN1	All_Malignant (pooled)	8998	505.0	5.612	0.04608	0.0	0.82103	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	AC-like Malignant	262	242.0	92.366	2.09647	2.28289	2.26973	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	CD8Tex	197	2.0	1.015	0.00727	0.0	0.71597	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	MES-like Malignant	5203	536.0	10.302	0.11491	0.0	1.11546	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	Malignant	367	25.0	6.812	0.05693	0.0	0.83571	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	Mono/Macro	3969	90.0	2.268	0.01994	0.0	0.87915	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	NPC-like Malignant	1368	17.0	1.243	0.01411	0.0	1.13512	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	OPC-like Malignant	1798	318.0	17.686	0.20411	0.0	1.15408	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	Oligodendrocyte	394	23.0	5.838	0.06657	0.0	1.14033	Present
+Glioma_GSE131928_10X	Synaptic	GJA1	All_Malignant (pooled)	8998	1138.0	12.647	0.17274	0.0	1.36586	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	AC-like Malignant	262	239.0	91.221	2.2164	2.43579	2.42969	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	CD8Tex	197	7.0	3.553	0.03852	0.0	1.08405	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	MES-like Malignant	5203	1695.0	32.577	0.37076	0.0	1.1381	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	Malignant	367	59.0	16.076	0.23055	0.0	1.43411	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	Mono/Macro	3969	117.0	2.948	0.02331	0.0	0.79068	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	NPC-like Malignant	1368	21.0	1.535	0.01574	0.0	1.02563	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	OPC-like Malignant	1798	474.0	26.363	0.42751	0.0	1.62164	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	Oligodendrocyte	394	21.0	5.33	0.06613	0.0	1.24081	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	AQP4	All_Malignant (pooled)	8998	2488.0	27.651	0.37615	0.0	1.36036	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	AC-like Malignant	262	130.0	49.618	0.39942	0.0	0.80498	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	CD8Tex	197	6.0	3.046	0.04118	0.0	1.35207	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	MES-like Malignant	5203	1308.0	25.139	0.12886	0.0	0.51257	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	Malignant	367	14.0	3.815	0.03157	0.0	0.82765	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	Mono/Macro	3969	36.0	0.907	0.00571	0.0	0.62901	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	NPC-like Malignant	1368	25.0	1.827	0.01727	0.0	0.94488	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	OPC-like Malignant	1798	110.0	6.118	0.04727	0.0	0.77269	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	Oligodendrocyte	394	16.0	4.061	0.04163	0.0	1.02508	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	SNTA1	All_Malignant (pooled)	8998	1587.0	17.637	0.0995	0.0	0.56414	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	AC-like Malignant	262	139.0	53.053	0.47357	0.48052	0.89263	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	CD8Tex	197	3.0	1.523	0.01329	0.0	0.87302	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	MES-like Malignant	5203	1976.0	37.978	0.26266	0.0	0.6916	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	Malignant	367	62.0	16.894	0.156	0.0	0.92343	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	Mono/Macro	3969	121.0	3.049	0.02316	0.0	0.75975	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	NPC-like Malignant	1368	127.0	9.284	0.09009	0.0	0.97046	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	OPC-like Malignant	1798	447.0	24.861	0.22168	0.0	0.89167	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	Oligodendrocyte	394	58.0	14.721	0.14971	0.0	1.01701	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DAG1	All_Malignant (pooled)	8998	2751.0	30.573	0.23002	0.0	0.75237	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	AC-like Malignant	262	84.0	32.061	0.24493	0.0	0.76396	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	CD8Tex	197	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	MES-like Malignant	5203	678.0	13.031	0.07571	0.0	0.58103	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	Malignant	367	33.0	8.992	0.07284	0.0	0.81007	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	Mono/Macro	3969	98.0	2.469	0.02049	0.0	0.82974	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	NPC-like Malignant	1368	93.0	6.798	0.06288	0.0	0.92499	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	OPC-like Malignant	1798	313.0	17.408	0.15124	0.0	0.86877	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	Oligodendrocyte	394	27.0	6.853	0.06898	0.0	1.00667	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	DMD	All_Malignant (pooled)	8998	1201.0	13.347	0.09366	0.0	0.70174	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	AC-like Malignant	262	99.0	37.786	0.41305	0.0	1.09312	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	CD8Tex	197	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	MES-like Malignant	5203	60.0	1.153	0.01507	0.0	1.30705	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	Malignant	367	9.0	2.452	0.02061	0.0	0.84028	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	Mono/Macro	3969	11.0	0.277	0.0021	0.0	0.75603	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	NPC-like Malignant	1368	8.0	0.585	0.00507	0.0	0.8672	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	OPC-like Malignant	1798	157.0	8.732	0.0877	0.0	1.00434	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	Oligodendrocyte	394	2.0	0.508	0.00439	0.0	0.86523	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	CLDN5	All_Malignant (pooled)	8998	333.0	3.701	0.03988	0.0	1.07755	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	AC-like Malignant	262	157.0	59.924	0.5351	0.58422	0.89297	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	CD8Tex	197	1.0	0.508	0.00466	0.0	0.91797	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	MES-like Malignant	5203	2033.0	39.074	0.27635	0.0	0.70727	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	Malignant	367	47.0	12.807	0.09326	0.0	0.72824	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	Mono/Macro	3969	106.0	2.671	0.01945	0.0	0.7281	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	NPC-like Malignant	1368	95.0	6.944	0.06821	0.0	0.98225	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	OPC-like Malignant	1798	416.0	23.137	0.20496	0.0	0.88586	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	Oligodendrocyte	394	169.0	42.893	0.59086	0.0	1.3775	Present
+Glioma_GSE131928_10X	Glymphatic-BBB	TJP1	All_Malignant (pooled)	8998	2748.0	30.54	0.23051	0.0	0.75478	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	AC-like Malignant	262	13.0	4.962	0.03741	0.0	0.75389	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	CD8Tex	197	7.0	3.553	0.04743	0.0	1.33486	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	MES-like Malignant	5203	779.0	14.972	0.06776	0.0	0.45255	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	Malignant	367	23.0	6.267	0.06116	0.0	0.97596	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	Mono/Macro	3969	300.0	7.559	0.0672	0.0	0.8891	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	NPC-like Malignant	1368	7.0	0.512	0.00432	0.0	0.84382	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	OPC-like Malignant	1798	75.0	4.171	0.03356	0.0	0.80455	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	Oligodendrocyte	394	19.0	4.822	0.04505	0.0	0.93423	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO1	All_Malignant (pooled)	8998	897.0	9.969	0.05013	0.0	0.50282	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	AC-like Malignant	262	2.0	0.763	0.00537	0.0	0.70361	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	CD8Tex	197	1.0	0.508	0.0069	0.0	1.35888	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	MES-like Malignant	5203	2.0	0.038	0.00035	0.0	0.90935	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	Malignant	367	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	Mono/Macro	3969	20.0	0.504	0.00404	0.0	0.8022	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	NPC-like Malignant	1368	1.0	0.073	0.00046	0.0	0.63345	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	OPC-like Malignant	1798	1.0	0.056	0.00028	0.0	0.51224	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	Oligodendrocyte	394	95.0	24.112	0.28257	0.0	1.17191	Present
+Glioma_GSE131928_10X	Mechanobiology	PIEZO2	All_Malignant (pooled)	8998	6.0	0.067	0.00049	0.0	0.7286	Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	AC-like Malignant	262	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	CD8Tex	197	1.0	0.508	0.00511	0.0	1.00731	Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	MES-like Malignant	5203	12.0	0.231	0.00172	0.0	0.74642	Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	Malignant	367	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	Mono/Macro	3969	64.0	1.612	0.01294	0.0	0.80247	Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	NPC-like Malignant	1368	2.0	0.146	0.00126	0.0	0.85886	Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	OPC-like Malignant	1798	1.0	0.056	0.0002	0.0	0.36129	Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	Oligodendrocyte	394	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Mechanobiology	TRPV4	All_Malignant (pooled)	8998	15.0	0.167	0.00123	0.0	0.73574	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	AC-like Malignant	262	84.0	32.061	0.25018	0.0	0.78032	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	CD8Tex	197	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	MES-like Malignant	5203	696.0	13.377	0.0624	0.0	0.46646	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	Malignant	367	14.0	3.815	0.0296	0.0	0.77601	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	Mono/Macro	3969	9.0	0.227	0.00127	0.0	0.55954	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	NPC-like Malignant	1368	0.0	0.0	0.0	0.0		Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	OPC-like Malignant	1798	70.0	3.893	0.0241	0.0	0.61906	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	Oligodendrocyte	394	3.0	0.761	0.00617	0.0	0.81038	Present
+Glioma_GSE131928_10X	Mechanobiology	YAP1	All_Malignant (pooled)	8998	864.0	9.602	0.04939	0.0	0.51435	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	AC-like Malignant	262	127.0	48.473	0.42305	0.0	0.87275	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	CD8Tex	197	2.0	1.015	0.01367	0.0	1.34608	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	MES-like Malignant	5203	2375.0	45.647	0.453	0.0	0.9924	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	Malignant	367	33.0	8.992	0.07321	0.0	0.81417	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	Mono/Macro	3969	81.0	2.041	0.01686	0.0	0.82603	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	NPC-like Malignant	1368	12.0	0.877	0.00745	0.0	0.84979	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	OPC-like Malignant	1798	134.0	7.453	0.05474	0.0	0.73456	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	Oligodendrocyte	394	15.0	3.807	0.03754	0.0	0.98596	Present
+Glioma_GSE131928_10X	Mechanobiology	WWTR1	All_Malignant (pooled)	8998	2681.0	29.796	0.28932	0.0	0.97101	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	AC-like Malignant	262	77.0	29.389	0.20643	0.0	0.70239	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	CD8Tex	197	84.0	42.64	0.6651	0.0	1.55981	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	MES-like Malignant	5203	3118.0	59.927	0.78441	0.82968	1.30895	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	Malignant	367	73.0	19.891	0.18496	0.0	0.92988	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	Mono/Macro	3969	1705.0	42.958	0.50215	0.0	1.16893	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	NPC-like Malignant	1368	268.0	19.591	0.19725	0.0	1.00687	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	OPC-like Malignant	1798	382.0	21.246	0.19082	0.0	0.89814	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	Oligodendrocyte	394	134.0	34.01	0.43913	0.0	1.29118	Present
+Glioma_GSE131928_10X	Mechanobiology	ITGB1	All_Malignant (pooled)	8998	3918.0	43.543	0.53525	0.0	1.22925	Present
